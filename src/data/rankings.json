@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T03:28:55.212Z",
+  "generatedAt": "2026-12-15T15:48:00.977Z",
   "methodologyVersion": "1.0.0",
   "asOf": {
-    "US": "2026-12-12",
+    "US": "2026-12-15",
     "KR": "2026-12-14"
   },
   "regime": {
@@ -10,7 +10,7 @@
       "multiplier": 0.7,
       "state": "caution",
       "indexAboveMA200": false,
-      "breadth": 0.48333333333333334
+      "breadth": 0.4483333333333333
     },
     "KR": {
       "multiplier": 0.5,
@@ -24,98 +24,108 @@
       "ultra_short": {
         "market": "US",
         "horizon": "ultra_short",
-        "asOf": "2026-12-12",
-        "turnover30d": 0.7065830721003133,
+        "asOf": "2026-12-15",
+        "turnover30d": 0.7094043887147333,
         "sampleWarning": false,
-        "stoppedOut": [],
+        "stoppedOut": [
+          {
+            "ticker": "RCL",
+            "name": "ROYAL CARIBBEAN CRUISES LTD",
+            "stop": 313.56,
+            "entryDate": "2026-12-12",
+            "lastPrice": 312.42,
+            "previousRank": 1,
+            "cooldownSessions": 5
+          }
+        ],
         "emptyReason": null,
         "rows": [
           {
             "rank": 1,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "RCL",
-            "name": "ROYAL CARIBBEAN CRUISES LTD",
+            "ticker": "ORCL",
+            "name": "ORACLE CORP",
             "market": "US",
-            "sector": "Industrials",
+            "sector": "Information Technology",
             "currency": "USD",
-            "price": 330.94,
-            "changePct": 1.37,
-            "score": 74.3,
-            "rawZ": 1.457,
+            "price": 107.76,
+            "changePct": 9.29,
+            "score": 64.9,
+            "rawZ": 0.893,
             "completeness": 0.8,
-            "riskGauge": 3,
+            "riskGauge": 5,
             "entry": {
-              "low": 328.04,
-              "high": 335.58
+              "low": 106,
+              "high": 110.57
             },
-            "stop": 313.56,
+            "stop": 97.22,
             "targets": {
-              "conservative": 342.53,
-              "base": 351.8,
-              "bull": 365.71
+              "conservative": 114.78,
+              "base": 120.4,
+              "bull": 128.83
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
+            "catalyst": "Oracle jumps as cloud growth, funding ease AI worries Plus 10 related stories.",
+            "catalystCluster": "c115",
             "factors": {
               "relativeVolume": {
-                "raw": 5.034,
-                "z": 3
+                "raw": 1.316,
+                "z": null
               },
               "gapQuality": {
-                "raw": 0.498,
+                "raw": 0.819,
                 "z": 3
               },
               "newsSentiment": {
-                "raw": null,
-                "z": null
+                "raw": 0.636,
+                "z": 1.512
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.691,
-                "z": 1.098
+                "raw": -0.189,
+                "z": -0.062
               }
             },
             "sparkline": [
-              307.18,
-              321.07,
-              313.17,
-              333.15,
-              322.73,
-              327.16,
-              336.98,
-              339.85,
-              335.18,
-              321.99,
-              323.27,
-              317.82,
-              307.39,
-              320.65,
-              303.15,
-              296.48,
-              307.14,
-              318.27,
-              314.11,
-              315.35,
-              320.93,
-              331.2,
-              330.65,
-              333.1,
-              329.62,
-              324.76,
-              329.88,
-              336.33,
-              326.47,
-              330.94
+              126.19,
+              123.73,
+              115.16,
+              116.1,
+              119.79,
+              117.98,
+              128.38,
+              127.11,
+              125.35,
+              119.09,
+              115,
+              113.89,
+              110.57,
+              101.19,
+              113.68,
+              109.5,
+              103.88,
+              107.13,
+              110.44,
+              109.23,
+              107.19,
+              107.69,
+              97.52,
+              94.8,
+              97.18,
+              99.35,
+              96.76,
+              97.18,
+              98.6,
+              107.76
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 6,
+            "sentiment": 0.636,
             "flags": [
               "partial_data"
             ]
@@ -124,88 +134,88 @@
             "rank": 2,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "FER",
-            "name": "Ferrovial N.V.",
+            "ticker": "TSLA",
+            "name": "Tesla, Inc.",
             "market": "US",
-            "sector": "Industrials",
+            "sector": "Consumer Discretionary",
             "currency": "USD",
-            "price": 60.77,
-            "changePct": 2.95,
-            "score": 73.8,
-            "rawZ": 1.428,
+            "price": 370.1,
+            "changePct": 2.08,
+            "score": 64.2,
+            "rawZ": 0.851,
             "completeness": 0.8,
-            "riskGauge": 2,
+            "riskGauge": 4,
             "entry": {
-              "low": 60.37,
-              "high": 61.41
+              "low": 365.37,
+              "high": 377.67
             },
-            "stop": 58.37,
+            "stop": 341.7,
             "targets": {
-              "conservative": 62.37,
-              "base": 63.66,
-              "bull": 65.58
+              "conservative": 389.03,
+              "base": 404.18,
+              "bull": 426.9
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system Plus 3 related stories.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 10.173,
-                "z": 3
+                "raw": null,
+                "z": null
               },
               "gapQuality": {
-                "raw": 0.396,
+                "raw": 0.407,
                 "z": 3
               },
               "newsSentiment": {
-                "raw": null,
-                "z": null
+                "raw": 0.62,
+                "z": 1.479
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.534,
-                "z": 0.882
+                "raw": -0.36,
+                "z": -0.3
               }
             },
             "sparkline": [
-              54.41,
-              56.24,
-              56.63,
-              58.01,
-              59.23,
-              58.71,
-              61.39,
-              60.99,
-              61.29,
-              61.17,
-              61.68,
-              61.76,
-              60.86,
-              60.89,
-              59.03,
-              57.34,
-              59.61,
-              59.06,
-              59.12,
-              60.25,
-              61.07,
-              61.6,
-              62.72,
-              62.33,
-              61.12,
-              60.8,
-              60.75,
-              61.77,
-              59.03,
-              60.77
+              398.5,
+              385.19,
+              343.69,
+              358.22,
+              378.05,
+              379.78,
+              390.84,
+              397.45,
+              390.22,
+              379.74,
+              380.11,
+              383.72,
+              374.41,
+              345.82,
+              385.46,
+              384.68,
+              380.14,
+              400,
+              413.73,
+              424.46,
+              424.59,
+              424.76,
+              410.65,
+              368.12,
+              364.7,
+              349.02,
+              347.87,
+              349.17,
+              362.57,
+              370.1
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0.62,
             "flags": [
               "partial_data"
             ]
@@ -214,88 +224,88 @@
             "rank": 3,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "AER",
-            "name": "AerCap Holdings N.V.",
+            "ticker": "NDAQ",
+            "name": "NASDAQ, INC.",
             "market": "US",
-            "sector": "Industrials",
+            "sector": "Financials",
             "currency": "USD",
-            "price": 171.84,
-            "changePct": 1.36,
-            "score": 73.5,
-            "rawZ": 1.412,
+            "price": 109.87,
+            "changePct": 0.46,
+            "score": 52.7,
+            "rawZ": 0.164,
             "completeness": 0.8,
-            "riskGauge": 2,
+            "riskGauge": 1,
             "entry": {
-              "low": 170.76,
-              "high": 173.57
+              "low": 109.22,
+              "high": 110.91
             },
-            "stop": 165.36,
+            "stop": 105.97,
             "targets": {
-              "conservative": 176.16,
-              "base": 179.62,
-              "bull": 184.81
+              "conservative": 112.47,
+              "base": 114.55,
+              "bull": 117.66
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "Nasdaq 100 Movers: MSTR, HONIV Plus 3 related stories.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 6.881,
-                "z": 3
-              },
-              "gapQuality": {
-                "raw": 0.115,
-                "z": 3
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0.042,
+                "z": 0.201
+              },
+              "newsSentiment": {
+                "raw": 0,
+                "z": -0.003
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.441,
-                "z": 0.755
+                "raw": 0.456,
+                "z": 0.833
               }
             },
             "sparkline": [
-              158.16,
-              162.97,
-              162.04,
-              165.34,
-              165.79,
-              169.25,
-              175.03,
-              175.85,
-              177.01,
-              175.99,
-              175.69,
-              173.23,
-              170.92,
-              172.22,
-              169.05,
-              164.09,
-              168.71,
-              167.57,
-              168.77,
-              171.2,
-              173.38,
-              176.54,
-              177.16,
-              177.62,
-              177,
-              177.34,
-              176.11,
-              177.55,
-              169.54,
-              171.84
+              106.97,
+              109.7,
+              106.53,
+              106.82,
+              108.2,
+              109.71,
+              109.38,
+              108.35,
+              108.17,
+              108.22,
+              104.84,
+              105.43,
+              103.66,
+              102.63,
+              105.05,
+              106.12,
+              106.77,
+              108.84,
+              109.08,
+              110.98,
+              112.54,
+              111.27,
+              111.24,
+              112.36,
+              116.02,
+              115.96,
+              112.17,
+              111.33,
+              109.37,
+              109.87
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0,
             "flags": [
               "partial_data"
             ]
@@ -304,88 +314,88 @@
             "rank": 4,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "NET",
-            "name": "Cloudflare, Inc.",
+            "ticker": "TGT",
+            "name": "TARGET CORP",
             "market": "US",
-            "sector": "Information Technology",
+            "sector": "Consumer Discretionary",
             "currency": "USD",
-            "price": 309.43,
-            "changePct": -6.48,
-            "score": 72.8,
-            "rawZ": 1.368,
+            "price": 162.21,
+            "changePct": -0.4,
+            "score": 52.1,
+            "rawZ": 0.128,
             "completeness": 0.8,
-            "riskGauge": 5,
+            "riskGauge": 2,
             "entry": {
-              "low": 302.92,
-              "high": 319.85
+              "low": 160.94,
+              "high": 164.25
             },
-            "stop": 270.37,
+            "stop": 154.59,
             "targets": {
-              "conservative": 335.47,
-              "base": 356.3,
-              "bull": 387.55
+              "conservative": 167.3,
+              "base": 171.37,
+              "bull": 177.47
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+            "catalyst": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now. Plus 3 related stories.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 4.973,
-                "z": 3
-              },
-              "gapQuality": {
-                "raw": 0.381,
-                "z": 3
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0.052,
+                "z": 0.393
+              },
+              "newsSentiment": {
+                "raw": 0,
+                "z": -0.003
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.198,
-                "z": 0.42
+                "raw": 0.096,
+                "z": 0.333
               }
             },
             "sparkline": [
-              280.7,
-              265.17,
-              273.62,
-              266.58,
-              244.51,
-              268.75,
-              293.75,
-              305.8,
-              315,
-              318.5,
-              305.81,
-              293.59,
-              284.8,
-              300.91,
-              303.68,
-              274.96,
-              291.13,
-              287.29,
-              283.3,
-              296.79,
-              331.75,
-              332.5,
-              329.98,
-              373.65,
-              384.01,
-              362.3,
-              376,
-              349.6,
-              330.87,
-              309.43
+              153.32,
+              161.96,
+              156.85,
+              157.3,
+              164.74,
+              161.78,
+              162.7,
+              160.9,
+              161.45,
+              160.32,
+              159.53,
+              165.93,
+              167.46,
+              165.83,
+              168.19,
+              176.06,
+              172.22,
+              171.97,
+              170.99,
+              171.28,
+              176.26,
+              175.95,
+              176.84,
+              178.7,
+              173.68,
+              171.77,
+              164.99,
+              164.3,
+              162.87,
+              162.21
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0,
             "flags": [
               "partial_data"
             ]
@@ -394,88 +404,88 @@
             "rank": 5,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "NXPI",
-            "name": "NXP Semiconductors N.V.",
+            "ticker": "PFE",
+            "name": "PFIZER INC",
             "market": "US",
-            "sector": "Information Technology",
+            "sector": "Health Care",
             "currency": "USD",
-            "price": 252,
-            "changePct": 0.29,
-            "score": 71.5,
-            "rawZ": 1.293,
+            "price": 26.74,
+            "changePct": -4.38,
+            "score": 50.8,
+            "rawZ": 0.045,
             "completeness": 0.8,
-            "riskGauge": 5,
+            "riskGauge": 1,
             "entry": {
-              "low": 248.63,
-              "high": 257.39
+              "low": 26.57,
+              "high": 27
             },
-            "stop": 231.8,
+            "stop": 25.73,
             "targets": {
-              "conservative": 265.47,
-              "base": 276.24,
-              "bull": 292.4
+              "conservative": 27.4,
+              "base": 27.94,
+              "bull": 28.74
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why. Plus 1 related story.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 2.353,
-                "z": 2.659
-              },
-              "gapQuality": {
-                "raw": 0.148,
-                "z": 3
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0,
+                "z": -0.674
+              },
+              "newsSentiment": {
+                "raw": 0.624,
+                "z": 1.489
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.278,
-                "z": 0.529
+                "raw": -0.709,
+                "z": -0.786
               }
             },
             "sparkline": [
-              259.61,
-              257.24,
-              262.79,
-              265.01,
-              244.43,
-              248.29,
-              256.42,
-              260.52,
-              268.44,
-              266.23,
-              264.04,
-              253.18,
-              251.51,
-              251.47,
-              250.76,
-              234.22,
-              255.01,
-              238.45,
-              241.99,
-              252.18,
-              256.73,
-              269.2,
-              262.46,
-              285.68,
-              267.53,
-              257.23,
-              254.07,
-              262.06,
-              251.26,
-              252
+              29.57,
+              30.35,
+              29.45,
+              29.39,
+              29.23,
+              29.36,
+              29.45,
+              28.83,
+              28.89,
+              28.86,
+              28.47,
+              28.06,
+              27.54,
+              27.4,
+              27.4,
+              28.46,
+              28.46,
+              28.52,
+              28.59,
+              28.27,
+              28.61,
+              28.32,
+              28.86,
+              28.92,
+              28.73,
+              28.37,
+              28.05,
+              27.82,
+              27.96,
+              26.74
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0.624,
             "flags": [
               "partial_data"
             ]
@@ -484,88 +494,88 @@
             "rank": 6,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "TEVA",
-            "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+            "ticker": "BMY",
+            "name": "BRISTOL MYERS SQUIBB CO",
             "market": "US",
             "sector": "Health Care",
             "currency": "USD",
-            "price": 37.24,
-            "changePct": 0.05,
-            "score": 70.1,
-            "rawZ": 1.208,
+            "price": 53.85,
+            "changePct": -1.86,
+            "score": 49.1,
+            "rawZ": -0.055,
             "completeness": 0.8,
-            "riskGauge": 3,
+            "riskGauge": 4,
             "entry": {
-              "low": 36.9,
-              "high": 37.79
+              "low": 53.35,
+              "high": 54.66
             },
-            "stop": 35.19,
+            "stop": 50.82,
             "targets": {
-              "conservative": 38.61,
-              "base": 39.7,
-              "bull": 41.34
+              "conservative": 55.87,
+              "base": 57.49,
+              "bull": 59.91
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "How Much Dividend Income Could $10,000 in Bristol Myers Squibb (BMY) Stock Generate by 2031?",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 10.249,
-                "z": 3
-              },
-              "gapQuality": {
-                "raw": 0.161,
-                "z": 3
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0,
+                "z": -0.674
+              },
+              "newsSentiment": {
+                "raw": 0.441,
+                "z": 1.051
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": -0.688,
-                "z": -0.798
+                "raw": -0.767,
+                "z": -0.866
               }
             },
             "sparkline": [
-              42.09,
-              40.7,
-              41.91,
-              41.85,
-              41.78,
-              42.61,
-              42.97,
-              42.4,
-              43.24,
-              43.65,
-              44.5,
-              42.57,
-              42.62,
-              42.23,
-              38.54,
-              39.23,
-              39.98,
-              40.1,
-              39.86,
-              39.94,
-              40.12,
-              39.31,
-              40.05,
-              39.72,
-              40.37,
-              39.07,
-              39.32,
-              38.43,
-              37.22,
-              37.24
+              61.71,
+              64.19,
+              63.13,
+              62.14,
+              62.14,
+              62.8,
+              62.91,
+              62.32,
+              63.43,
+              62.93,
+              61.35,
+              59.56,
+              58.34,
+              58.8,
+              59.84,
+              62.02,
+              61.56,
+              61.12,
+              62.15,
+              61.67,
+              63.08,
+              63.13,
+              64.88,
+              64.69,
+              62.08,
+              62.35,
+              61,
+              59.9,
+              54.87,
+              53.85
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0.441,
             "flags": [
               "partial_data"
             ]
@@ -574,88 +584,88 @@
             "rank": 7,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "VALE",
-            "name": "Vale S.A.",
+            "ticker": "RIO",
+            "name": "RIO TINTO PLC",
             "market": "US",
             "sector": "Materials",
             "currency": "USD",
-            "price": 10.08,
-            "changePct": 1.41,
-            "score": 69,
-            "rawZ": 1.142,
+            "price": 75.01,
+            "changePct": -0.79,
+            "score": 47.6,
+            "rawZ": -0.143,
             "completeness": 0.8,
-            "riskGauge": 3,
+            "riskGauge": 2,
             "entry": {
-              "low": 9.99,
-              "high": 10.22
+              "low": 74.53,
+              "high": 75.78
             },
-            "stop": 9.56,
+            "stop": 72.11,
             "targets": {
-              "conservative": 10.43,
-              "base": 10.7,
-              "bull": 11.12
+              "conservative": 76.95,
+              "base": 78.49,
+              "bull": 80.82
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 2.453,
-                "z": 2.924
-              },
-              "gapQuality": {
-                "raw": 0.099,
-                "z": 2.601
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0,
+                "z": -0.674
+              },
+              "newsSentiment": {
+                "raw": 0.262,
+                "z": 0.623
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": -0.554,
-                "z": -0.614
+                "raw": -0.782,
+                "z": -0.886
               }
             },
             "sparkline": [
-              11.39,
-              11.34,
-              10.98,
-              11.43,
-              11.45,
-              11.59,
-              11.97,
-              11.58,
-              11.58,
-              11.28,
-              11.22,
-              10.46,
-              10.42,
-              10.04,
-              9.83,
-              9.49,
-              9.8,
-              9.37,
-              9.81,
-              10.27,
-              10.33,
-              10.17,
-              10.2,
-              10.23,
-              10.23,
-              10.22,
-              10.21,
-              10.26,
-              9.94,
-              10.08
+              81.62,
+              84.56,
+              83.16,
+              83.73,
+              86.39,
+              84.54,
+              84.97,
+              83.28,
+              82.95,
+              80.05,
+              79.47,
+              75.9,
+              74.7,
+              72.73,
+              75.11,
+              73.19,
+              74.58,
+              76.47,
+              77.29,
+              77.78,
+              78.62,
+              80.15,
+              80.27,
+              79.92,
+              80.05,
+              81.4,
+              78.31,
+              79.06,
+              75.61,
+              75.01
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0.262,
             "flags": [
               "partial_data"
             ]
@@ -664,178 +674,178 @@
             "rank": 8,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "KYMR",
-            "name": "Kymera Therapeutics, Inc.",
+            "ticker": "NVDA",
+            "name": "NVIDIA CORP",
             "market": "US",
-            "sector": "Health Care",
+            "sector": "Information Technology",
             "currency": "USD",
-            "price": 153.05,
-            "changePct": -3.84,
-            "score": 68.7,
-            "rawZ": 1.124,
+            "price": 120.75,
+            "changePct": -2.32,
+            "score": 45.5,
+            "rawZ": -0.271,
             "completeness": 0.8,
             "riskGauge": 5,
             "entry": {
-              "low": 150.65,
-              "high": 156.88
+              "low": 118.41,
+              "high": 124.5
             },
-            "stop": 138.67,
+            "stop": 106.7,
             "targets": {
-              "conservative": 162.64,
-              "base": 170.3,
-              "bull": 181.81
+              "conservative": 130.12,
+              "base": 137.61,
+              "bull": 148.85
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says Plus 11 related stories.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 9.22,
-                "z": 3
-              },
-              "gapQuality": {
-                "raw": 0.064,
-                "z": 1.457
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0,
+                "z": -0.674
+              },
+              "newsSentiment": {
+                "raw": 0.002,
+                "z": 0.003
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.347,
-                "z": 0.625
+                "raw": -0.798,
+                "z": -0.909
               }
             },
             "sparkline": [
-              126.63,
-              127.51,
-              127.09,
-              136.25,
-              128.12,
-              131.73,
-              138.86,
-              136.64,
-              134.84,
-              127.17,
-              127.57,
-              125.85,
-              121.52,
-              121.13,
-              119.39,
-              115.31,
-              150.37,
-              173.92,
-              173.77,
-              175.53,
-              173,
-              173.77,
-              178.23,
-              178.72,
-              172.34,
-              165.16,
-              164.24,
-              164.55,
-              159.17,
-              153.05
+              206.69,
+              199.81,
+              181.31,
+              186.34,
+              178.38,
+              168.62,
+              173.45,
+              165.92,
+              162.59,
+              155.89,
+              155.21,
+              150.72,
+              145.75,
+              125.33,
+              164.79,
+              155.13,
+              149.06,
+              150.25,
+              152.31,
+              156.42,
+              151.72,
+              150.57,
+              138.81,
+              130.87,
+              129.86,
+              132.82,
+              125.57,
+              127.53,
+              123.62,
+              120.75
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 5,
+            "sentiment": 0.002,
             "flags": [
               "partial_data"
             ]
           },
           {
             "rank": 9,
-            "movement": -6,
-            "heldSessions": 2,
-            "ticker": "AVGO",
-            "name": "Broadcom Inc.",
+            "movement": "NEW",
+            "heldSessions": 1,
+            "ticker": "BA",
+            "name": "BOEING CO",
             "market": "US",
-            "sector": "Information Technology",
+            "sector": "Industrials",
             "currency": "USD",
-            "price": 350.8,
-            "changePct": 8.72,
-            "score": 68.2,
-            "rawZ": 1.091,
+            "price": 152.49,
+            "changePct": 0.87,
+            "score": 45.4,
+            "rawZ": -0.275,
             "completeness": 0.8,
-            "riskGauge": 5,
+            "riskGauge": 3,
             "entry": {
-              "low": 345.98,
-              "high": 358.51
+              "low": 151.18,
+              "high": 154.59
             },
-            "stop": 321.87,
+            "stop": 144.62,
             "targets": {
-              "conservative": 370.08,
-              "base": 385.51,
-              "bull": 408.65
+              "conservative": 157.74,
+              "base": 161.93,
+              "bull": 168.23
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp Plus 4 related stories.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 2.1,
-                "z": 1.958
-              },
-              "gapQuality": {
-                "raw": 0.535,
-                "z": 3
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0.029,
+                "z": -0.071
+              },
+              "newsSentiment": {
+                "raw": -0.261,
+                "z": -0.626
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.179,
-                "z": 0.394
+                "raw": -0.795,
+                "z": -0.905
               }
             },
             "sparkline": [
-              326.08,
-              322.23,
-              332.13,
-              325.48,
-              291.53,
-              293.69,
-              319.48,
-              331.98,
-              345.22,
-              364.36,
-              347.01,
-              333.4,
-              341.6,
-              354.05,
-              346.65,
-              304.41,
-              313.55,
-              301.08,
-              300.86,
-              312.34,
-              324.3,
-              341.86,
-              340.36,
-              344.08,
-              317.18,
-              310.22,
-              312.04,
-              316.37,
-              322.66,
-              350.8
+              173.31,
+              177,
+              172.5,
+              173.4,
+              172.38,
+              173.38,
+              174.54,
+              171.55,
+              171.5,
+              165.22,
+              163.91,
+              162.91,
+              160.51,
+              155.89,
+              162.39,
+              163.59,
+              164.53,
+              167.24,
+              171.02,
+              173.57,
+              172.9,
+              173.57,
+              169.49,
+              164.99,
+              163.92,
+              162.4,
+              158.04,
+              159.87,
+              151.17,
+              152.49
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 2,
+            "sentiment": -0.261,
             "flags": [
               "partial_data"
             ]
@@ -844,130 +854,99 @@
             "rank": 10,
             "movement": "NEW",
             "heldSessions": 1,
-            "ticker": "AFRM",
-            "name": "Affirm Holdings, Inc.",
+            "ticker": "AAPL",
+            "name": "Apple Inc.",
             "market": "US",
-            "sector": "Financials",
+            "sector": "Information Technology",
             "currency": "USD",
-            "price": 66.17,
-            "changePct": 7.35,
-            "score": 67,
-            "rawZ": 1.021,
+            "price": 329.28,
+            "changePct": -1.02,
+            "score": 45.1,
+            "rawZ": -0.293,
             "completeness": 0.8,
-            "riskGauge": 5,
+            "riskGauge": 1,
             "entry": {
-              "low": 65.29,
-              "high": 67.58
+              "low": 327.46,
+              "high": 332.18
             },
-            "stop": 60.9,
+            "stop": 318.39,
             "targets": {
-              "conservative": 69.68,
-              "base": 72.49,
-              "bull": 76.71
+              "conservative": 336.54,
+              "base": 342.35,
+              "bull": 351.06
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+            "catalyst": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why. Plus 4 related stories.",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 2.044,
-                "z": 1.795
-              },
-              "gapQuality": {
-                "raw": 0.751,
-                "z": 3
-              },
-              "newsSentiment": {
                 "raw": null,
                 "z": null
+              },
+              "gapQuality": {
+                "raw": 0,
+                "z": -0.674
+              },
+              "newsSentiment": {
+                "raw": -0.389,
+                "z": -0.886
               },
               "volatilityExpansion": {
                 "raw": 0,
                 "z": 0
               },
               "trendPosition": {
-                "raw": 0.029,
-                "z": 0.188
+                "raw": -0.053,
+                "z": 0.126
               }
             },
             "sparkline": [
-              73.47,
-              73.58,
-              71.97,
-              75.59,
-              69.66,
-              68.11,
-              68.03,
-              65.95,
-              67.84,
-              65.84,
-              65.11,
-              62.71,
-              59.44,
-              58.91,
-              56.91,
-              54,
-              58.41,
-              59.44,
-              60.52,
-              61.88,
-              63.02,
-              65.53,
-              66.8,
-              64.11,
-              62.9,
-              62.98,
-              63.46,
-              62.4,
-              61.64,
-              66.17
+              331.65,
+              349.24,
+              343.91,
+              342.11,
+              350.42,
+              348.25,
+              355.36,
+              354.88,
+              356.27,
+              352.78,
+              351.91,
+              352.45,
+              349.21,
+              342.56,
+              349.08,
+              354.07,
+              355.58,
+              358.54,
+              354,
+              351.19,
+              350.95,
+              346.85,
+              345.87,
+              349.46,
+              354.05,
+              352.27,
+              341.43,
+              338.65,
+              332.67,
+              329.28
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": -0.389,
             "flags": [
               "partial_data"
             ]
           }
         ],
-        "justMissed": [
-          {
-            "ticker": "SHOP",
-            "name": "SHOPIFY INC.",
-            "score": 70.9,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "LSCC",
-            "name": "LATTICE SEMICONDUCTOR CORP",
-            "score": 67.9,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "PDD",
-            "name": "PDD Holdings Inc.",
-            "score": 67.7,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "DAL",
-            "name": "DELTA AIR LINES, INC.",
-            "score": 67.3,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "IBM",
-            "name": "INTERNATIONAL BUSINESS MACHINES CORP",
-            "score": 67.1,
-            "displacedBy": "sector_cap"
-          }
-        ]
+        "justMissed": []
       },
       "mid_term": {
         "market": "US",
         "horizon": "mid_term",
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-15",
         "turnover30d": 0.1,
         "sampleWarning": false,
         "stoppedOut": [],
@@ -976,27 +955,27 @@
           {
             "rank": 1,
             "movement": 0,
-            "heldSessions": 22,
+            "heldSessions": 23,
             "ticker": "GKOS",
             "name": "GLAUKOS Corp",
             "market": "US",
             "sector": "Health Care",
             "currency": "USD",
-            "price": 255.85,
-            "changePct": 0.44,
-            "score": 72.6,
-            "rawZ": 1.355,
+            "price": 267.73,
+            "changePct": 2.4,
+            "score": 78.6,
+            "rawZ": 1.713,
             "completeness": 1,
             "riskGauge": 4,
             "entry": {
-              "low": 248.79,
-              "high": 259.38
+              "low": 260.83,
+              "high": 271.17
             },
-            "stop": 221.96,
+            "stop": 224.92,
             "targets": {
-              "conservative": 285.25,
-              "base": 308.77,
-              "bull": 338.18
+              "conservative": 296.46,
+              "base": 319.44,
+              "bull": 348.18
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
@@ -1005,29 +984,27 @@
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
-                "raw": 0.537,
-                "z": 0.466
+                "raw": 0.647,
+                "z": 2.514
               },
               "fundamentalMomentum": {
                 "raw": 0.35,
-                "z": 2.44
+                "z": 2.383
               },
               "earningsDrift": {
-                "raw": 0.103,
+                "raw": 0.096,
                 "z": 3
               },
               "moneyFlow": {
-                "raw": 0.224,
-                "z": 1.995
+                "raw": 0.223,
+                "z": 2.423
               },
               "sectorStrength": {
-                "raw": 0.218,
-                "z": 2.159
+                "raw": 0.189,
+                "z": 1.726
               }
             },
             "sparkline": [
-              237.6,
-              238.61,
               233.04,
               246.7,
               219.98,
@@ -1055,7 +1032,9 @@
               265.27,
               250.89,
               254.74,
-              255.85
+              255.85,
+              261.46,
+              267.73
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -1063,204 +1042,28 @@
           },
           {
             "rank": 2,
-            "movement": 1,
-            "heldSessions": 25,
-            "ticker": "RKT",
-            "name": "Rocket Companies, Inc.",
-            "market": "US",
-            "sector": "Financials",
-            "currency": "USD",
-            "price": 15.54,
-            "changePct": 4.51,
-            "score": 68.3,
-            "rawZ": 1.096,
-            "completeness": 1,
-            "riskGauge": 4,
-            "entry": {
-              "low": 15.12,
-              "high": 15.75
-            },
-            "stop": 13.55,
-            "targets": {
-              "conservative": 17.3,
-              "base": 18.71,
-              "bull": 20.46
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 45,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "trendAlignment": {
-                "raw": 0.52,
-                "z": 0.442
-              },
-              "fundamentalMomentum": {
-                "raw": 0.558,
-                "z": 3
-              },
-              "earningsDrift": {
-                "raw": 0.059,
-                "z": 2.35
-              },
-              "moneyFlow": {
-                "raw": 0.155,
-                "z": 1.559
-              },
-              "sectorStrength": {
-                "raw": 0.047,
-                "z": 0.302
-              }
-            },
-            "sparkline": [
-              12.8,
-              13.77,
-              13.81,
-              15.01,
-              14.82,
-              15.06,
-              15.19,
-              14.45,
-              14.44,
-              13.71,
-              13.71,
-              13.75,
-              13.26,
-              13.49,
-              13.19,
-              13.75,
-              13.89,
-              14.25,
-              15.3,
-              15.06,
-              14.61,
-              15.07,
-              15.58,
-              14.9,
-              15.22,
-              15.13,
-              15.26,
-              15.43,
-              14.87,
-              15.54
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": []
-          },
-          {
-            "rank": 3,
-            "movement": -1,
-            "heldSessions": 21,
-            "ticker": "NBIX",
-            "name": "NEUROCRINE BIOSCIENCES INC",
-            "market": "US",
-            "sector": "Health Care",
-            "currency": "USD",
-            "price": 166.64,
-            "changePct": 0.78,
-            "score": 67.2,
-            "rawZ": 1.035,
-            "completeness": 1,
-            "riskGauge": 3,
-            "entry": {
-              "low": 162.96,
-              "high": 168.48
-            },
-            "stop": 151.3,
-            "targets": {
-              "conservative": 181.98,
-              "base": 194.26,
-              "bull": 209.6
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 45,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "trendAlignment": {
-                "raw": 0.512,
-                "z": 0.43
-              },
-              "fundamentalMomentum": {
-                "raw": 0.293,
-                "z": 1.934
-              },
-              "earningsDrift": {
-                "raw": 0.045,
-                "z": 1.772
-              },
-              "moneyFlow": {
-                "raw": 0.143,
-                "z": 1.484
-              },
-              "sectorStrength": {
-                "raw": 0.218,
-                "z": 2.159
-              }
-            },
-            "sparkline": [
-              146.1,
-              145.35,
-              164.85,
-              166.05,
-              159.76,
-              164.63,
-              168.86,
-              169.14,
-              174.41,
-              169.4,
-              167.4,
-              165.31,
-              165.92,
-              162.86,
-              156.59,
-              150.57,
-              158.08,
-              163.47,
-              166,
-              165.18,
-              166.82,
-              166.96,
-              172.99,
-              172.54,
-              174.66,
-              165.43,
-              163.65,
-              168.93,
-              165.35,
-              166.64
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": []
-          },
-          {
-            "rank": 4,
-            "movement": 0,
-            "heldSessions": 26,
+            "movement": 2,
+            "heldSessions": 27,
             "ticker": "REGN",
             "name": "REGENERON PHARMACEUTICALS, INC.",
             "market": "US",
             "sector": "Health Care",
             "currency": "USD",
-            "price": 1041.1,
-            "changePct": 0.53,
-            "score": 67.2,
-            "rawZ": 1.034,
+            "price": 1025.84,
+            "changePct": -0.83,
+            "score": 72.7,
+            "rawZ": 1.363,
             "completeness": 1,
             "riskGauge": 2,
             "entry": {
-              "low": 1025,
-              "high": 1049
+              "low": 1010,
+              "high": 1034
             },
-            "stop": 908,
+            "stop": 916,
             "targets": {
-              "conservative": 1110,
-              "base": 1164,
-              "bull": 1233
+              "conservative": 1093,
+              "base": 1147,
+              "bull": 1214
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
@@ -1269,29 +1072,27 @@
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
-                "raw": 0.717,
-                "z": 0.674
+                "raw": 0.63,
+                "z": 2.47
               },
               "fundamentalMomentum": {
                 "raw": 0.196,
-                "z": 1.062
+                "z": 1.048
               },
               "earningsDrift": {
-                "raw": 0.073,
-                "z": 2.91
+                "raw": 0.068,
+                "z": 2.921
               },
               "moneyFlow": {
-                "raw": 0.057,
-                "z": 0.937
+                "raw": 0.032,
+                "z": 1.427
               },
               "sectorStrength": {
-                "raw": 0.218,
-                "z": 2.159
+                "raw": 0.189,
+                "z": 1.726
               }
             },
             "sparkline": [
-              926.95,
-              960.28,
               972.37,
               929.72,
               901.98,
@@ -1319,36 +1120,38 @@
               1060.48,
               1052.01,
               1035.6,
-              1041.1
+              1041.1,
+              1034.47,
+              1025.84
             ],
             "newsCount": 0,
             "sentiment": null,
             "flags": []
           },
           {
-            "rank": 5,
-            "movement": 0,
-            "heldSessions": 2,
-            "ticker": "APP",
-            "name": "AppLovin Corp",
+            "rank": 3,
+            "movement": -1,
+            "heldSessions": 26,
+            "ticker": "RKT",
+            "name": "Rocket Companies, Inc.",
             "market": "US",
-            "sector": "Information Technology",
+            "sector": "Financials",
             "currency": "USD",
-            "price": 448.53,
-            "changePct": 2.32,
-            "score": 66.5,
-            "rawZ": 0.992,
+            "price": 15.43,
+            "changePct": -1.81,
+            "score": 72.6,
+            "rawZ": 1.358,
             "completeness": 1,
-            "riskGauge": 5,
+            "riskGauge": 4,
             "entry": {
-              "low": 433.42,
-              "high": 456.08
+              "low": 15.02,
+              "high": 15.63
             },
-            "stop": 352.76,
+            "stop": 13.7,
             "targets": {
-              "conservative": 511.48,
-              "base": 561.84,
-              "bull": 624.79
+              "conservative": 17.09,
+              "base": 18.43,
+              "bull": 20.1
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
@@ -1357,86 +1160,86 @@
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
-                "raw": 0.591,
-                "z": 0.547
+                "raw": 0.486,
+                "z": 2.102
               },
               "fundamentalMomentum": {
-                "raw": 0.359,
-                "z": 2.523
-              },
-              "earningsDrift": {
-                "raw": 0.284,
+                "raw": 0.558,
                 "z": 3
               },
+              "earningsDrift": {
+                "raw": 0.055,
+                "z": 2.36
+              },
               "moneyFlow": {
-                "raw": 0.208,
-                "z": 1.899
+                "raw": -0.012,
+                "z": 1.159
               },
               "sectorStrength": {
-                "raw": -0.114,
-                "z": -1.44
+                "raw": 0.048,
+                "z": 0.493
               }
             },
             "sparkline": [
-              228.5,
-              228.85,
-              245.51,
-              271.75,
-              356.1,
-              391.22,
-              410,
-              395.51,
-              404.77,
-              393.68,
-              409.1,
-              415.22,
-              398.94,
-              390.91,
-              379.02,
-              348.29,
-              373.92,
-              381.11,
-              378.95,
-              399.21,
-              408.9,
-              427.82,
-              422.37,
-              400.83,
-              387.49,
-              389.04,
-              433.38,
-              437,
-              438.37,
-              448.53
+              13.81,
+              15.01,
+              14.82,
+              15.06,
+              15.19,
+              14.45,
+              14.44,
+              13.71,
+              13.71,
+              13.75,
+              13.26,
+              13.49,
+              13.19,
+              13.75,
+              13.89,
+              14.25,
+              15.3,
+              15.06,
+              14.61,
+              15.07,
+              15.58,
+              14.9,
+              15.22,
+              15.13,
+              15.26,
+              15.43,
+              14.87,
+              15.54,
+              15.71,
+              15.43
             ],
             "newsCount": 0,
             "sentiment": null,
             "flags": []
           },
           {
-            "rank": 6,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "rank": 4,
+            "movement": 2,
+            "heldSessions": 2,
             "ticker": "CASY",
             "name": "CASEYS GENERAL STORES INC",
             "market": "US",
             "sector": "Consumer Discretionary",
             "currency": "USD",
-            "price": 739.94,
-            "changePct": -0.19,
-            "score": 65.1,
-            "rawZ": 0.906,
+            "price": 752.71,
+            "changePct": -0.62,
+            "score": 72.5,
+            "rawZ": 1.351,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
-              "low": 726.43,
-              "high": 746.69
+              "low": 739.89,
+              "high": 759.12
             },
-            "stop": 683.65,
+            "stop": 694.46,
             "targets": {
-              "conservative": 796.23,
-              "base": 841.25,
-              "bull": 897.54
+              "conservative": 806.13,
+              "base": 848.86,
+              "bull": 902.27
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
@@ -1445,29 +1248,27 @@
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
-                "raw": 0.555,
-                "z": 0.493
+                "raw": 0.593,
+                "z": 2.375
               },
               "fundamentalMomentum": {
                 "raw": 0.352,
-                "z": 2.457
+                "z": 2.399
               },
               "earningsDrift": {
                 "raw": null,
                 "z": null
               },
               "moneyFlow": {
-                "raw": 0.188,
-                "z": 1.768
+                "raw": 0.091,
+                "z": 1.785
               },
               "sectorStrength": {
-                "raw": 0.052,
-                "z": 0.359
+                "raw": 0.069,
+                "z": 0.674
               }
             },
             "sparkline": [
-              680.19,
-              668.17,
               665.39,
               674.84,
               689.53,
@@ -1495,7 +1296,9 @@
               720.5,
               737.91,
               741.32,
-              739.94
+              739.94,
+              757.4,
+              752.71
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -1504,60 +1307,322 @@
             ]
           },
           {
+            "rank": 5,
+            "movement": -2,
+            "heldSessions": 22,
+            "ticker": "NBIX",
+            "name": "NEUROCRINE BIOSCIENCES INC",
+            "market": "US",
+            "sector": "Health Care",
+            "currency": "USD",
+            "price": 166.15,
+            "changePct": -1.46,
+            "score": 71.4,
+            "rawZ": 1.286,
+            "completeness": 1,
+            "riskGauge": 3,
+            "entry": {
+              "low": 162.53,
+              "high": 167.96
+            },
+            "stop": 151.06,
+            "targets": {
+              "conservative": 181.24,
+              "base": 193.32,
+              "bull": 208.41
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 45,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "trendAlignment": {
+                "raw": 0.496,
+                "z": 2.128
+              },
+              "fundamentalMomentum": {
+                "raw": 0.293,
+                "z": 1.893
+              },
+              "earningsDrift": {
+                "raw": 0.043,
+                "z": 1.781
+              },
+              "moneyFlow": {
+                "raw": 0.048,
+                "z": 1.519
+              },
+              "sectorStrength": {
+                "raw": 0.189,
+                "z": 1.726
+              }
+            },
+            "sparkline": [
+              164.85,
+              166.05,
+              159.76,
+              164.63,
+              168.86,
+              169.14,
+              174.41,
+              169.4,
+              167.4,
+              165.31,
+              165.92,
+              162.86,
+              156.59,
+              150.57,
+              158.08,
+              163.47,
+              166,
+              165.18,
+              166.82,
+              166.96,
+              172.99,
+              172.54,
+              174.66,
+              165.43,
+              163.65,
+              168.93,
+              165.35,
+              166.64,
+              168.62,
+              166.15
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": []
+          },
+          {
+            "rank": 6,
+            "movement": -1,
+            "heldSessions": 3,
+            "ticker": "APP",
+            "name": "AppLovin Corp",
+            "market": "US",
+            "sector": "Information Technology",
+            "currency": "USD",
+            "price": 431.5,
+            "changePct": -0.1,
+            "score": 71.4,
+            "rawZ": 1.286,
+            "completeness": 1,
+            "riskGauge": 5,
+            "entry": {
+              "low": 416.64,
+              "high": 438.93
+            },
+            "stop": 358.07,
+            "targets": {
+              "conservative": 493.41,
+              "base": 542.95,
+              "bull": 604.86
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 45,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "trendAlignment": {
+                "raw": 0.502,
+                "z": 2.145
+              },
+              "fundamentalMomentum": {
+                "raw": 0.359,
+                "z": 2.464
+              },
+              "earningsDrift": {
+                "raw": 0.265,
+                "z": 3
+              },
+              "moneyFlow": {
+                "raw": 0.073,
+                "z": 1.676
+              },
+              "sectorStrength": {
+                "raw": -0.117,
+                "z": -0.955
+              }
+            },
+            "sparkline": [
+              245.51,
+              271.75,
+              356.1,
+              391.22,
+              410,
+              395.51,
+              404.77,
+              393.68,
+              409.1,
+              415.22,
+              398.94,
+              390.91,
+              379.02,
+              348.29,
+              373.92,
+              381.11,
+              378.95,
+              399.21,
+              408.9,
+              427.82,
+              422.37,
+              400.83,
+              387.49,
+              389.04,
+              433.38,
+              437,
+              438.37,
+              448.53,
+              431.93,
+              431.5
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": []
+          },
+          {
             "rank": 7,
             "movement": "NEW",
             "heldSessions": 1,
+            "ticker": "CHWY",
+            "name": "Chewy, Inc.",
+            "market": "US",
+            "sector": "Consumer Discretionary",
+            "currency": "USD",
+            "price": 27.41,
+            "changePct": -0.54,
+            "score": 69.8,
+            "rawZ": 1.189,
+            "completeness": 1,
+            "riskGauge": 4,
+            "entry": {
+              "low": 26.62,
+              "high": 27.81
+            },
+            "stop": 21.28,
+            "targets": {
+              "conservative": 30.71,
+              "base": 33.34,
+              "bull": 36.64
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 45,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "trendAlignment": {
+                "raw": 0.622,
+                "z": 2.45
+              },
+              "fundamentalMomentum": {
+                "raw": 0.047,
+                "z": -0.236
+              },
+              "earningsDrift": {
+                "raw": 0.276,
+                "z": 3
+              },
+              "moneyFlow": {
+                "raw": 0.286,
+                "z": 2.423
+              },
+              "sectorStrength": {
+                "raw": 0.069,
+                "z": 0.674
+              }
+            },
+            "sparkline": [
+              22.05,
+              23.4,
+              23,
+              22.56,
+              23.05,
+              22.86,
+              23.15,
+              22.6,
+              22.52,
+              21.62,
+              20.42,
+              20.7,
+              20.37,
+              19.5,
+              19.71,
+              19.52,
+              20.47,
+              20.37,
+              19.94,
+              19.42,
+              19.8,
+              20.43,
+              20.21,
+              20.4,
+              20.57,
+              26.38,
+              25.78,
+              26.72,
+              27.56,
+              27.41
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": []
+          },
+          {
+            "rank": 8,
+            "movement": -1,
+            "heldSessions": 2,
             "ticker": "CVNA",
             "name": "CARVANA CO.",
             "market": "US",
             "sector": "Consumer Discretionary",
             "currency": "USD",
-            "price": 77.97,
-            "changePct": 4.98,
-            "score": 64.4,
-            "rawZ": 0.861,
+            "price": 78.01,
+            "changePct": -0.25,
+            "score": 69.5,
+            "rawZ": 1.167,
             "completeness": 1,
             "riskGauge": 4,
             "entry": {
-              "low": 75.76,
-              "high": 79.07
+              "low": 75.98,
+              "high": 79.03
             },
-            "stop": 67.92,
+            "stop": 68.71,
             "targets": {
-              "conservative": 87.17,
-              "base": 94.53,
-              "bull": 103.74
+              "conservative": 86.48,
+              "base": 93.26,
+              "bull": 101.73
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 45,
-            "catalyst": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
-                "raw": 0.581,
-                "z": 0.532
+                "raw": 0.565,
+                "z": 2.305
               },
               "fundamentalMomentum": {
                 "raw": 0.269,
-                "z": 1.716
+                "z": 1.682
               },
               "earningsDrift": {
-                "raw": 0.056,
-                "z": 2.233
+                "raw": 0.053,
+                "z": 2.243
               },
               "moneyFlow": {
-                "raw": 0.102,
-                "z": 1.22
+                "raw": -0.046,
+                "z": 0.951
               },
               "sectorStrength": {
-                "raw": 0.052,
-                "z": 0.359
+                "raw": 0.069,
+                "z": 0.674
               }
             },
             "sparkline": [
-              68.29,
-              72,
               71.28,
               77.56,
               72.08,
@@ -1585,95 +1650,9 @@
               77.5,
               75.94,
               74.27,
-              77.97
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": []
-          },
-          {
-            "rank": 8,
-            "movement": 0,
-            "heldSessions": 7,
-            "ticker": "IONQ",
-            "name": "IonQ, Inc.",
-            "market": "US",
-            "sector": "Information Technology",
-            "currency": "USD",
-            "price": 29,
-            "changePct": -3.4,
-            "score": 63.1,
-            "rawZ": 0.786,
-            "completeness": 1,
-            "riskGauge": 5,
-            "entry": {
-              "low": 27.22,
-              "high": 29.89
-            },
-            "stop": 21.6,
-            "targets": {
-              "conservative": 36.4,
-              "base": 42.32,
-              "bull": 49.71
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 45,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "trendAlignment": {
-                "raw": -0.406,
-                "z": -0.927
-              },
-              "fundamentalMomentum": {
-                "raw": 1.175,
-                "z": 3
-              },
-              "earningsDrift": {
-                "raw": 0.1,
-                "z": 3
-              },
-              "moneyFlow": {
-                "raw": 0.181,
-                "z": 1.722
-              },
-              "sectorStrength": {
-                "raw": -0.114,
-                "z": -1.44
-              }
-            },
-            "sparkline": [
-              30.04,
-              28.17,
-              29.99,
-              29.54,
-              26.43,
-              32.62,
-              35.34,
-              34.99,
-              34.06,
-              30.86,
-              28.88,
-              26.45,
-              24.84,
-              23.48,
-              22.71,
-              20.72,
-              23.34,
-              22.4,
-              23.54,
-              24.97,
-              26.26,
-              27.89,
-              28.79,
-              34.64,
-              30.99,
-              31.21,
-              31.05,
-              32.17,
-              30.02,
-              29
+              77.97,
+              78.21,
+              78.01
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -1681,116 +1660,28 @@
           },
           {
             "rank": 9,
-            "movement": "NEW",
-            "heldSessions": 1,
-            "ticker": "U",
-            "name": "Unity Software Inc.",
-            "market": "US",
-            "sector": "Information Technology",
-            "currency": "USD",
-            "price": 52.69,
-            "changePct": 0.38,
-            "score": 63,
-            "rawZ": 0.781,
-            "completeness": 1,
-            "riskGauge": 4,
-            "entry": {
-              "low": 51.01,
-              "high": 53.53
-            },
-            "stop": 45.7,
-            "targets": {
-              "conservative": 59.68,
-              "base": 65.28,
-              "bull": 72.27
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 45,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "trendAlignment": {
-                "raw": 0.593,
-                "z": 0.55
-              },
-              "fundamentalMomentum": {
-                "raw": 0.339,
-                "z": 2.343
-              },
-              "earningsDrift": {
-                "raw": 0.107,
-                "z": 3
-              },
-              "moneyFlow": {
-                "raw": -0.021,
-                "z": 0.439
-              },
-              "sectorStrength": {
-                "raw": -0.114,
-                "z": -1.44
-              }
-            },
-            "sparkline": [
-              37.7,
-              38.87,
-              40.48,
-              42.46,
-              48.8,
-              51.49,
-              51.43,
-              50.34,
-              49.65,
-              50.18,
-              52.81,
-              51.88,
-              50.36,
-              48.96,
-              46.7,
-              44.75,
-              47.48,
-              48.37,
-              48.24,
-              50.3,
-              51.32,
-              53.61,
-              53.06,
-              50.52,
-              50.02,
-              50.45,
-              52.31,
-              54.15,
-              52.49,
-              52.69
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": []
-          },
-          {
-            "rank": 10,
-            "movement": -4,
-            "heldSessions": 8,
+            "movement": 1,
+            "heldSessions": 9,
             "ticker": "SN",
             "name": "SharkNinja, Inc.",
             "market": "US",
             "sector": "Industrials",
             "currency": "USD",
-            "price": 241.23,
-            "changePct": -2.27,
-            "score": 61.4,
-            "rawZ": 0.685,
+            "price": 245.07,
+            "changePct": 2.43,
+            "score": 69.3,
+            "rawZ": 1.155,
             "completeness": 0.8,
             "riskGauge": 4,
             "entry": {
-              "low": 235.58,
-              "high": 244.06
+              "low": 239.42,
+              "high": 247.9
             },
-            "stop": 215.57,
+            "stop": 217.25,
             "targets": {
-              "conservative": 264.78,
-              "base": 283.63,
-              "bull": 307.18
+              "conservative": 268.62,
+              "base": 287.46,
+              "bull": 311.01
             },
             "targetBasis": "atr",
             "thesisInvalidation": null,
@@ -1799,29 +1690,27 @@
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
-                "raw": 0.503,
-                "z": 0.417
+                "raw": 0.548,
+                "z": 2.261
               },
               "fundamentalMomentum": {
                 "raw": null,
                 "z": null
               },
               "earningsDrift": {
-                "raw": 0.047,
-                "z": 1.832
+                "raw": 0.044,
+                "z": 1.842
               },
               "moneyFlow": {
-                "raw": 0.499,
-                "z": 2.185
+                "raw": 0.277,
+                "z": 2.423
               },
               "sectorStrength": {
-                "raw": -0.044,
-                "z": -0.674
+                "raw": -0.071,
+                "z": -0.551
               }
             },
             "sparkline": [
-              208,
-              213.22,
               210.59,
               219.25,
               217.13,
@@ -1849,50 +1738,122 @@
               254.95,
               248.93,
               246.83,
-              241.23
+              241.23,
+              239.26,
+              245.07
             ],
             "newsCount": 0,
             "sentiment": null,
             "flags": [
               "partial_data"
             ]
+          },
+          {
+            "rank": 10,
+            "movement": -1,
+            "heldSessions": 2,
+            "ticker": "U",
+            "name": "Unity Software Inc.",
+            "market": "US",
+            "sector": "Information Technology",
+            "currency": "USD",
+            "price": 48.06,
+            "changePct": -3.19,
+            "score": 67.5,
+            "rawZ": 1.049,
+            "completeness": 1,
+            "riskGauge": 5,
+            "entry": {
+              "low": 46.31,
+              "high": 48.94
+            },
+            "stop": 40.75,
+            "targets": {
+              "conservative": 55.38,
+              "base": 61.24,
+              "bull": 68.56
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 45,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "trendAlignment": {
+                "raw": 0.392,
+                "z": 1.863
+              },
+              "fundamentalMomentum": {
+                "raw": 0.339,
+                "z": 2.29
+              },
+              "earningsDrift": {
+                "raw": 0.1,
+                "z": 3
+              },
+              "moneyFlow": {
+                "raw": -0.136,
+                "z": 0.402
+              },
+              "sectorStrength": {
+                "raw": -0.117,
+                "z": -0.955
+              }
+            },
+            "sparkline": [
+              40.48,
+              42.46,
+              48.8,
+              51.49,
+              51.43,
+              50.34,
+              49.65,
+              50.18,
+              52.81,
+              51.88,
+              50.36,
+              48.96,
+              46.7,
+              44.75,
+              47.48,
+              48.37,
+              48.24,
+              50.3,
+              51.32,
+              53.61,
+              53.06,
+              50.52,
+              50.02,
+              50.45,
+              52.31,
+              54.15,
+              52.49,
+              52.69,
+              49.65,
+              48.06
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": []
           }
         ],
         "justMissed": [
           {
             "ticker": "ROIV",
             "name": "Roivant Sciences Ltd.",
-            "score": 69.1,
+            "score": 74.5,
             "displacedBy": "sector_cap"
           },
           {
             "ticker": "PRAX",
             "name": "Praxis Precision Medicines, Inc.",
-            "score": 68.8,
+            "score": 73.7,
             "displacedBy": "sector_cap"
           },
           {
             "ticker": "BBIO",
             "name": "BridgeBio Pharma, Inc.",
-            "score": 67.2,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "MRNA",
-            "name": "Moderna, Inc.",
-            "score": 64.6,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "FROG",
-            "name": "JFrog Ltd",
-            "score": 62.8,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "NTSK",
-            "name": "Netskope Inc",
-            "score": 62.4,
+            "score": 72.1,
             "displacedBy": "sector_cap"
           }
         ]
@@ -1900,7 +1861,7 @@
       "long_term": {
         "market": "US",
         "horizon": "long_term",
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-15",
         "turnover30d": 0.013793103448275864,
         "sampleWarning": true,
         "stoppedOut": [],
@@ -1909,27 +1870,27 @@
           {
             "rank": 1,
             "movement": 0,
-            "heldSessions": 61,
+            "heldSessions": 62,
             "ticker": "VST",
             "name": "Vistra Corp.",
             "market": "US",
             "sector": "Utilities",
             "currency": "USD",
-            "price": 125.45,
-            "changePct": -4.69,
+            "price": 130.37,
+            "changePct": 2.17,
             "score": 80.2,
             "rawZ": 1.811,
             "completeness": 0.8,
             "riskGauge": 4,
             "entry": {
-              "low": 118.86,
-              "high": 128.75
+              "low": 124.06,
+              "high": 133.52
             },
             "stop": null,
             "targets": {
-              "conservative": 113,
-              "base": 150.66,
-              "bull": 203.39
+              "conservative": 117.43,
+              "base": 156.57,
+              "bull": 211.37
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -1943,7 +1904,7 @@
             "factors": {
               "growthQuality": {
                 "raw": 0.889,
-                "z": 1.077
+                "z": 1.078
               },
               "capitalEfficiency": {
                 "raw": 0.842,
@@ -1954,17 +1915,15 @@
                 "z": null
               },
               "valuation": {
-                "raw": -1.52,
-                "z": 1.71
+                "raw": -1.536,
+                "z": 1.635
               },
               "fScore": {
                 "raw": 7.5,
-                "z": 1.049
+                "z": 1.18
               }
             },
             "sparkline": [
-              138.37,
-              134.61,
               139.59,
               120.29,
               112.89,
@@ -1992,7 +1951,9 @@
               131.05,
               137.04,
               131.62,
-              125.45
+              125.45,
+              127.6,
+              130.37
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2003,27 +1964,27 @@
           {
             "rank": 2,
             "movement": 0,
-            "heldSessions": 61,
+            "heldSessions": 62,
             "ticker": "SO",
             "name": "SOUTHERN CO",
             "market": "US",
             "sector": "Utilities",
             "currency": "USD",
-            "price": 92.47,
-            "changePct": -1.55,
-            "score": 77.8,
-            "rawZ": 1.669,
+            "price": 92.08,
+            "changePct": -0.35,
+            "score": 78.1,
+            "rawZ": 1.684,
             "completeness": 0.8,
             "riskGauge": 1,
             "entry": {
-              "low": 90.88,
-              "high": 93.26
+              "low": 90.58,
+              "high": 92.83
             },
             "stop": null,
             "targets": {
-              "conservative": 82.21,
-              "base": 109.62,
-              "bull": 147.98
+              "conservative": 81.87,
+              "base": 109.15,
+              "bull": 147.36
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -2037,7 +1998,7 @@
             "factors": {
               "growthQuality": {
                 "raw": 0.857,
-                "z": 0.956
+                "z": 0.96
               },
               "capitalEfficiency": {
                 "raw": 0.842,
@@ -2048,8 +2009,8 @@
                 "z": null
               },
               "valuation": {
-                "raw": -1.501,
-                "z": 1.851
+                "raw": -1.499,
+                "z": 1.911
               },
               "fScore": {
                 "raw": 4.5,
@@ -2057,8 +2018,6 @@
               }
             },
             "sparkline": [
-              92.95,
-              93.84,
               92.99,
               92.36,
               92.58,
@@ -2086,7 +2045,9 @@
               95.31,
               94.54,
               93.93,
-              92.47
+              92.47,
+              92.4,
+              92.08
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2097,27 +2058,27 @@
           {
             "rank": 3,
             "movement": 0,
-            "heldSessions": 59,
+            "heldSessions": 60,
             "ticker": "DXCM",
             "name": "DEXCOM INC",
             "market": "US",
             "sector": "Health Care",
             "currency": "USD",
-            "price": 77.64,
-            "changePct": 2.05,
-            "score": 72.4,
-            "rawZ": 1.347,
+            "price": 76.77,
+            "changePct": -0.99,
+            "score": 74.6,
+            "rawZ": 1.474,
             "completeness": 0.8,
             "riskGauge": 4,
             "entry": {
-              "low": 74.27,
-              "high": 79.33
+              "low": 73.53,
+              "high": 78.39
             },
             "stop": null,
             "targets": {
-              "conservative": 87.48,
-              "base": 116.64,
-              "bull": 157.46
+              "conservative": 86.5,
+              "base": 115.33,
+              "bull": 155.7
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -2131,19 +2092,19 @@
             "factors": {
               "growthQuality": {
                 "raw": 1.484,
-                "z": 2.226
+                "z": 2.486
               },
               "capitalEfficiency": {
                 "raw": 1.49,
-                "z": 1.169
+                "z": 1.269
               },
               "cashGeneration": {
                 "raw": null,
                 "z": null
               },
               "valuation": {
-                "raw": -1.919,
-                "z": 0.162
+                "raw": -1.912,
+                "z": 0.206
               },
               "fScore": {
                 "raw": 9,
@@ -2151,8 +2112,6 @@
               }
             },
             "sparkline": [
-              82.29,
-              84.76,
               82.97,
               88.48,
               84.46,
@@ -2180,7 +2139,9 @@
               78.05,
               77.86,
               76.08,
-              77.64
+              77.64,
+              77.54,
+              76.77
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2191,27 +2152,27 @@
           {
             "rank": 4,
             "movement": 0,
-            "heldSessions": 61,
+            "heldSessions": 62,
             "ticker": "CVNA",
             "name": "CARVANA CO.",
             "market": "US",
             "sector": "Consumer Discretionary",
             "currency": "USD",
-            "price": 77.97,
-            "changePct": 4.98,
-            "score": 72.1,
-            "rawZ": 1.323,
+            "price": 78.01,
+            "changePct": -0.25,
+            "score": 73.1,
+            "rawZ": 1.384,
             "completeness": 0.8,
             "riskGauge": 4,
             "entry": {
-              "low": 74.29,
-              "high": 79.81
+              "low": 74.63,
+              "high": 79.71
             },
             "stop": null,
             "targets": {
-              "conservative": 90.64,
-              "base": 120.86,
-              "bull": 163.16
+              "conservative": 90.7,
+              "base": 120.93,
+              "bull": 163.25
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -2220,16 +2181,16 @@
               "Revenue growth falls below zero year-over-year for two quarters"
             ],
             "maxHoldSessions": 504,
-            "catalyst": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
             "catalystCluster": null,
             "factors": {
               "growthQuality": {
                 "raw": 1.55,
-                "z": 1.466
+                "z": 1.631
               },
               "capitalEfficiency": {
                 "raw": 1.4,
-                "z": 0.462
+                "z": 0.48
               },
               "cashGeneration": {
                 "raw": null,
@@ -2245,8 +2206,6 @@
               }
             },
             "sparkline": [
-              68.29,
-              72,
               71.28,
               77.56,
               72.08,
@@ -2274,7 +2233,9 @@
               77.5,
               75.94,
               74.27,
-              77.97
+              77.97,
+              78.21,
+              78.01
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2284,216 +2245,28 @@
           },
           {
             "rank": 5,
-            "movement": 3,
-            "heldSessions": 26,
-            "ticker": "SCCO",
-            "name": "SOUTHERN COPPER CORP/",
-            "market": "US",
-            "sector": "Materials",
-            "currency": "USD",
-            "price": 143.75,
-            "changePct": -0.35,
-            "score": 68.3,
-            "rawZ": 1.1,
-            "completeness": 0.8,
-            "riskGauge": 4,
-            "entry": {
-              "low": 137.14,
-              "high": 147.05
-            },
-            "stop": null,
-            "targets": {
-              "conservative": 152.17,
-              "base": 202.89,
-              "bull": 273.9
-            },
-            "targetBasis": "fair_value_band",
-            "thesisInvalidation": [
-              "Return on invested capital declines for two consecutive quarters",
-              "Free cash flow turns negative on a trailing-twelve-month basis",
-              "Revenue growth falls below zero year-over-year for two quarters"
-            ],
-            "maxHoldSessions": 504,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "growthQuality": {
-                "raw": 1.312,
-                "z": 3
-              },
-              "capitalEfficiency": {
-                "raw": 1.464,
-                "z": 0.765
-              },
-              "cashGeneration": {
-                "raw": 0.026,
-                "z": -0.674
-              },
-              "valuation": {
-                "raw": -1.384,
-                "z": 0.97
-              },
-              "fScore": {
-                "raw": null,
-                "z": null
-              }
-            },
-            "sparkline": [
-              175.77,
-              177.58,
-              173.49,
-              176.84,
-              165.38,
-              167.27,
-              176.02,
-              170.36,
-              172.61,
-              168.21,
-              164.08,
-              153.87,
-              155.42,
-              146.21,
-              141.46,
-              134.02,
-              143.32,
-              136.85,
-              140.99,
-              146.99,
-              145.75,
-              148.78,
-              150.63,
-              152.32,
-              152.71,
-              148.69,
-              148.42,
-              151.96,
-              144.25,
-              143.75
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 6,
-            "movement": 0,
-            "heldSessions": 22,
-            "ticker": "STRL",
-            "name": "STERLING INFRASTRUCTURE, INC.",
-            "market": "US",
-            "sector": "Industrials",
-            "currency": "USD",
-            "price": 286.42,
-            "changePct": 4.3,
-            "score": 68.1,
-            "rawZ": 1.083,
-            "completeness": 0.8,
-            "riskGauge": 5,
-            "entry": {
-              "low": 261.08,
-              "high": 299.09
-            },
-            "stop": null,
-            "targets": {
-              "conservative": 382.94,
-              "base": 510.59,
-              "bull": 689.29
-            },
-            "targetBasis": "fair_value_band",
-            "thesisInvalidation": [
-              "Return on invested capital declines for two consecutive quarters",
-              "Free cash flow turns negative on a trailing-twelve-month basis",
-              "Revenue growth falls below zero year-over-year for two quarters"
-            ],
-            "maxHoldSessions": 504,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "growthQuality": {
-                "raw": 1.55,
-                "z": 1.242
-              },
-              "capitalEfficiency": {
-                "raw": 1.49,
-                "z": 0.82
-              },
-              "cashGeneration": {
-                "raw": null,
-                "z": null
-              },
-              "valuation": {
-                "raw": -1.436,
-                "z": 1.357
-              },
-              "fScore": {
-                "raw": 7.714,
-                "z": 0.809
-              }
-            },
-            "sparkline": [
-              345.91,
-              335.45,
-              361.15,
-              283.66,
-              244.34,
-              252.82,
-              290.67,
-              289.56,
-              303.85,
-              301.6,
-              292.39,
-              275.13,
-              275.26,
-              276.36,
-              273.25,
-              247.92,
-              278.77,
-              256.15,
-              260.7,
-              272.25,
-              281.88,
-              312.41,
-              327.63,
-              325.08,
-              301.53,
-              282.42,
-              281.97,
-              298.91,
-              274.62,
-              286.42
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 7,
-            "movement": -2,
-            "heldSessions": 19,
+            "movement": 2,
+            "heldSessions": 20,
             "ticker": "RMD",
             "name": "RESMED INC",
             "market": "US",
             "sector": "Health Care",
             "currency": "USD",
-            "price": 237.14,
-            "changePct": 2.51,
-            "score": 68,
-            "rawZ": 1.081,
+            "price": 239.25,
+            "changePct": -0.14,
+            "score": 69.4,
+            "rawZ": 1.166,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
-              "low": 230.4,
-              "high": 240.51
+              "low": 232.63,
+              "high": 242.56
             },
             "stop": null,
             "targets": {
-              "conservative": 238.3,
-              "base": 317.74,
-              "bull": 428.95
+              "conservative": 240.42,
+              "base": 320.56,
+              "bull": 432.76
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -2502,24 +2275,24 @@
               "Revenue growth falls below zero year-over-year for two quarters"
             ],
             "maxHoldSessions": 504,
-            "catalyst": "What Is the Required Minimum Distribution (RMD) on a $750,000 Retirement Account?",
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
             "catalystCluster": null,
             "factors": {
               "growthQuality": {
                 "raw": 1.172,
-                "z": 1.351
+                "z": 1.532
               },
               "capitalEfficiency": {
                 "raw": 1.384,
-                "z": 1.025
+                "z": 1.119
               },
               "cashGeneration": {
                 "raw": null,
                 "z": null
               },
               "valuation": {
-                "raw": -1.725,
-                "z": 0.859
+                "raw": -1.73,
+                "z": 0.843
               },
               "fScore": {
                 "raw": 7.875,
@@ -2527,8 +2300,6 @@
               }
             },
             "sparkline": [
-              229.3,
-              232.3,
               226.45,
               239.84,
               238.65,
@@ -2556,7 +2327,9 @@
               239.31,
               238.17,
               231.33,
-              237.14
+              237.14,
+              239.58,
+              239.25
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2565,123 +2338,29 @@
             ]
           },
           {
-            "rank": 8,
-            "movement": -1,
-            "heldSessions": 4,
-            "ticker": "SMCI",
-            "name": "Super Micro Computer, Inc.",
-            "market": "US",
-            "sector": "Information Technology",
-            "currency": "USD",
-            "price": 21.58,
-            "changePct": -3.53,
-            "score": 67.9,
-            "rawZ": 1.076,
-            "completeness": 0.8,
-            "riskGauge": 5,
-            "entry": {
-              "low": 19.51,
-              "high": 22.61
-            },
-            "stop": null,
-            "targets": {
-              "conservative": 29.5,
-              "base": 39.33,
-              "bull": 53.09
-            },
-            "targetBasis": "fair_value_band",
-            "thesisInvalidation": [
-              "Return on invested capital declines for two consecutive quarters",
-              "Free cash flow turns negative on a trailing-twelve-month basis",
-              "Revenue growth falls below zero year-over-year for two quarters"
-            ],
-            "maxHoldSessions": 504,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "growthQuality": {
-                "raw": 1.55,
-                "z": 0.674
-              },
-              "capitalEfficiency": {
-                "raw": 1.49,
-                "z": 0.892
-              },
-              "cashGeneration": {
-                "raw": null,
-                "z": null
-              },
-              "valuation": {
-                "raw": -0.491,
-                "z": 3
-              },
-              "fScore": {
-                "raw": 4.5,
-                "z": -0.899
-              }
-            },
-            "sparkline": [
-              32.95,
-              30.44,
-              31.39,
-              29.6,
-              27.08,
-              28.76,
-              28.6,
-              27.79,
-              30.43,
-              26.99,
-              26.87,
-              25.03,
-              24.14,
-              24.37,
-              23.84,
-              21.65,
-              24.53,
-              22.62,
-              23.31,
-              23.76,
-              23.78,
-              25.63,
-              25.58,
-              25.93,
-              24.53,
-              23.08,
-              22.34,
-              23.87,
-              22.37,
-              21.58
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 9,
-            "movement": 0,
-            "heldSessions": 61,
+            "rank": 6,
+            "movement": 3,
+            "heldSessions": 62,
             "ticker": "D",
             "name": "DOMINION ENERGY, INC",
             "market": "US",
             "sector": "Utilities",
             "currency": "USD",
-            "price": 63.72,
-            "changePct": -2.97,
-            "score": 66.8,
-            "rawZ": 1.01,
+            "price": 63.38,
+            "changePct": -0.43,
+            "score": 69.2,
+            "rawZ": 1.154,
             "completeness": 0.8,
             "riskGauge": 1,
             "entry": {
-              "low": 62.44,
-              "high": 64.36
+              "low": 62.17,
+              "high": 63.98
             },
             "stop": null,
             "targets": {
-              "conservative": 52.99,
-              "base": 70.66,
-              "bull": 95.39
+              "conservative": 52.71,
+              "base": 70.27,
+              "bull": 94.87
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -2695,28 +2374,26 @@
             "factors": {
               "growthQuality": {
                 "raw": 0.693,
-                "z": 0.348
+                "z": 0.364
               },
               "capitalEfficiency": {
                 "raw": 0.634,
-                "z": 2.558
+                "z": 2.902
               },
               "cashGeneration": {
                 "raw": null,
                 "z": null
               },
               "valuation": {
-                "raw": -1.735,
-                "z": 0.09
+                "raw": -1.733,
+                "z": 0.183
               },
               "fScore": {
                 "raw": 6.429,
-                "z": 0.674
+                "z": 0.759
               }
             },
             "sparkline": [
-              66.62,
-              67.72,
               66.78,
               69.75,
               68.97,
@@ -2744,7 +2421,291 @@
               67.79,
               67.25,
               65.67,
-              63.72
+              63.72,
+              63.65,
+              63.38
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 7,
+            "movement": -2,
+            "heldSessions": 27,
+            "ticker": "SCCO",
+            "name": "SOUTHERN COPPER CORP/",
+            "market": "US",
+            "sector": "Materials",
+            "currency": "USD",
+            "price": 135.61,
+            "changePct": -0.5,
+            "score": 69,
+            "rawZ": 1.14,
+            "completeness": 0.8,
+            "riskGauge": 4,
+            "entry": {
+              "low": 129.19,
+              "high": 138.82
+            },
+            "stop": null,
+            "targets": {
+              "conservative": 143.55,
+              "base": 191.4,
+              "bull": 258.39
+            },
+            "targetBasis": "fair_value_band",
+            "thesisInvalidation": [
+              "Return on invested capital declines for two consecutive quarters",
+              "Free cash flow turns negative on a trailing-twelve-month basis",
+              "Revenue growth falls below zero year-over-year for two quarters"
+            ],
+            "maxHoldSessions": 504,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "growthQuality": {
+                "raw": 1.312,
+                "z": 3
+              },
+              "capitalEfficiency": {
+                "raw": 1.464,
+                "z": 0.892
+              },
+              "cashGeneration": {
+                "raw": 0.028,
+                "z": -0.674
+              },
+              "valuation": {
+                "raw": -1.339,
+                "z": 1.004
+              },
+              "fScore": {
+                "raw": null,
+                "z": null
+              }
+            },
+            "sparkline": [
+              173.49,
+              176.84,
+              165.38,
+              167.27,
+              176.02,
+              170.36,
+              172.61,
+              168.21,
+              164.08,
+              153.87,
+              155.42,
+              146.21,
+              141.46,
+              134.02,
+              143.32,
+              136.85,
+              140.99,
+              146.99,
+              145.75,
+              148.78,
+              150.63,
+              152.32,
+              152.71,
+              148.69,
+              148.42,
+              151.96,
+              144.25,
+              143.75,
+              136.29,
+              135.61
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 8,
+            "movement": 0,
+            "heldSessions": 5,
+            "ticker": "SMCI",
+            "name": "Super Micro Computer, Inc.",
+            "market": "US",
+            "sector": "Information Technology",
+            "currency": "USD",
+            "price": 21.31,
+            "changePct": 0.52,
+            "score": 68.4,
+            "rawZ": 1.103,
+            "completeness": 0.8,
+            "riskGauge": 5,
+            "entry": {
+              "low": 19.4,
+              "high": 22.27
+            },
+            "stop": null,
+            "targets": {
+              "conservative": 29.13,
+              "base": 38.84,
+              "bull": 52.43
+            },
+            "targetBasis": "fair_value_band",
+            "thesisInvalidation": [
+              "Return on invested capital declines for two consecutive quarters",
+              "Free cash flow turns negative on a trailing-twelve-month basis",
+              "Revenue growth falls below zero year-over-year for two quarters"
+            ],
+            "maxHoldSessions": 504,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "growthQuality": {
+                "raw": 1.55,
+                "z": 0.674
+              },
+              "capitalEfficiency": {
+                "raw": 1.49,
+                "z": 0.886
+              },
+              "cashGeneration": {
+                "raw": null,
+                "z": null
+              },
+              "valuation": {
+                "raw": -0.477,
+                "z": 3
+              },
+              "fScore": {
+                "raw": 4.5,
+                "z": -0.674
+              }
+            },
+            "sparkline": [
+              31.39,
+              29.6,
+              27.08,
+              28.76,
+              28.6,
+              27.79,
+              30.43,
+              26.99,
+              26.87,
+              25.03,
+              24.14,
+              24.37,
+              23.84,
+              21.65,
+              24.53,
+              22.62,
+              23.31,
+              23.76,
+              23.78,
+              25.63,
+              25.58,
+              25.93,
+              24.53,
+              23.08,
+              22.34,
+              23.87,
+              22.37,
+              21.58,
+              21.2,
+              21.31
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 9,
+            "movement": -3,
+            "heldSessions": 23,
+            "ticker": "STRL",
+            "name": "STERLING INFRASTRUCTURE, INC.",
+            "market": "US",
+            "sector": "Industrials",
+            "currency": "USD",
+            "price": 293.94,
+            "changePct": 2.42,
+            "score": 67.4,
+            "rawZ": 1.042,
+            "completeness": 0.8,
+            "riskGauge": 5,
+            "entry": {
+              "low": 270.14,
+              "high": 305.84
+            },
+            "stop": null,
+            "targets": {
+              "conservative": 392.99,
+              "base": 523.99,
+              "bull": 707.39
+            },
+            "targetBasis": "fair_value_band",
+            "thesisInvalidation": [
+              "Return on invested capital declines for two consecutive quarters",
+              "Free cash flow turns negative on a trailing-twelve-month basis",
+              "Revenue growth falls below zero year-over-year for two quarters"
+            ],
+            "maxHoldSessions": 504,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "growthQuality": {
+                "raw": 1.55,
+                "z": 1.242
+              },
+              "capitalEfficiency": {
+                "raw": 1.49,
+                "z": 0.788
+              },
+              "cashGeneration": {
+                "raw": null,
+                "z": null
+              },
+              "valuation": {
+                "raw": -1.452,
+                "z": 1.219
+              },
+              "fScore": {
+                "raw": 7.714,
+                "z": 0.809
+              }
+            },
+            "sparkline": [
+              361.15,
+              283.66,
+              244.34,
+              252.82,
+              290.67,
+              289.56,
+              303.85,
+              301.6,
+              292.39,
+              275.13,
+              275.26,
+              276.36,
+              273.25,
+              247.92,
+              278.77,
+              256.15,
+              260.7,
+              272.25,
+              281.88,
+              312.41,
+              327.63,
+              325.08,
+              301.53,
+              282.42,
+              281.97,
+              298.91,
+              274.62,
+              286.42,
+              287,
+              293.94
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2755,27 +2716,27 @@
           {
             "rank": 10,
             "movement": 0,
-            "heldSessions": 60,
+            "heldSessions": 61,
             "ticker": "CDE",
             "name": "Coeur Mining, Inc.",
             "market": "US",
             "sector": "Materials",
             "currency": "USD",
-            "price": 12.67,
-            "changePct": 0.64,
-            "score": 64.7,
-            "rawZ": 0.879,
+            "price": 12.6,
+            "changePct": 1.49,
+            "score": 65.6,
+            "rawZ": 0.936,
             "completeness": 1,
             "riskGauge": 5,
             "entry": {
-              "low": 11.87,
-              "high": 13.07
+              "low": 11.84,
+              "high": 12.97
             },
             "stop": null,
             "targets": {
-              "conservative": 17.32,
-              "base": 23.09,
-              "bull": 31.17
+              "conservative": 17.22,
+              "base": 22.95,
+              "bull": 30.99
             },
             "targetBasis": "fair_value_band",
             "thesisInvalidation": [
@@ -2793,24 +2754,22 @@
               },
               "capitalEfficiency": {
                 "raw": 0.436,
-                "z": -1.046
+                "z": -0.886
               },
               "cashGeneration": {
                 "raw": 0.345,
-                "z": 0.742
+                "z": 0.749
               },
               "valuation": {
-                "raw": -1.186,
-                "z": 1.412
+                "raw": -1.18,
+                "z": 1.349
               },
               "fScore": {
                 "raw": 5.143,
-                "z": -0.674
+                "z": -0.385
               }
             },
             "sparkline": [
-              13.1,
-              13.3,
               13.39,
               14.56,
               14.61,
@@ -2838,7 +2797,9 @@
               13.27,
               13.66,
               12.59,
-              12.67
+              12.67,
+              12.41,
+              12.6
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2850,7 +2811,7 @@
       "ultra_long": {
         "market": "US",
         "horizon": "ultra_long",
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-15",
         "turnover30d": 0.020689655172413793,
         "sampleWarning": true,
         "stoppedOut": [],
@@ -2859,27 +2820,27 @@
           {
             "rank": 1,
             "movement": 0,
-            "heldSessions": 19,
+            "heldSessions": 20,
             "ticker": "PSA",
             "name": "Public Storage",
             "market": "US",
             "sector": "Real Estate",
             "currency": "USD",
-            "price": 330.56,
-            "changePct": 0.01,
-            "score": 75.5,
-            "rawZ": 1.528,
+            "price": 319.94,
+            "changePct": -1.45,
+            "score": 75.8,
+            "rawZ": 1.549,
             "completeness": 1,
             "riskGauge": 1,
             "entry": {
-              "low": 321.69,
-              "high": 333.52
+              "low": 310.87,
+              "high": 322.96
             },
             "stop": null,
             "targets": {
-              "conservative": 379.02,
-              "base": 423.07,
-              "bull": 477.11
+              "conservative": 366.84,
+              "base": 409.48,
+              "bull": 461.78
             },
             "targetBasis": "compounding_scenarios",
             "thesisInvalidation": [
@@ -2898,7 +2859,7 @@
               },
               "cashFlowDurability": {
                 "raw": 0.818,
-                "z": -0.301
+                "z": -0.29
               },
               "reinvestmentRunway": {
                 "raw": 0.036,
@@ -2910,12 +2871,10 @@
               },
               "shareholderYield": {
                 "raw": -0.001,
-                "z": 1.332
+                "z": 1.485
               }
             },
             "sparkline": [
-              324.77,
-              333.24,
               333.39,
               342.76,
               340.5,
@@ -2943,7 +2902,9 @@
               337.31,
               335.93,
               330.53,
-              330.56
+              330.56,
+              324.66,
+              319.94
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -2952,27 +2913,27 @@
           {
             "rank": 2,
             "movement": 0,
-            "heldSessions": 82,
+            "heldSessions": 83,
             "ticker": "MSFT",
             "name": "MICROSOFT CORP",
             "market": "US",
             "sector": "Information Technology",
             "currency": "USD",
-            "price": 439.91,
-            "changePct": -0.38,
-            "score": 74.1,
-            "rawZ": 1.444,
+            "price": 429.78,
+            "changePct": 0.37,
+            "score": 73.5,
+            "rawZ": 1.407,
             "completeness": 1,
             "riskGauge": 5,
             "entry": {
-              "low": 416.02,
-              "high": 447.87
+              "low": 406.81,
+              "high": 437.44
             },
             "stop": null,
             "targets": {
-              "conservative": 710.04,
-              "base": 1026.63,
-              "bull": 1513.48
+              "conservative": 693.69,
+              "base": 1002.99,
+              "bull": 1478.63
             },
             "targetBasis": "compounding_scenarios",
             "thesisInvalidation": [
@@ -2987,15 +2948,15 @@
             "factors": {
               "moatStrength": {
                 "raw": 0.878,
-                "z": 1.483
+                "z": 1.467
               },
               "cashFlowDurability": {
                 "raw": 0.92,
-                "z": 0.542
+                "z": 0.547
               },
               "reinvestmentRunway": {
                 "raw": 0.129,
-                "z": 1.685
+                "z": 1.515
               },
               "balanceSheetStrength": {
                 "raw": 0.871,
@@ -3003,12 +2964,10 @@
               },
               "shareholderYield": {
                 "raw": 0.305,
-                "z": 0.682
+                "z": 0.684
               }
             },
             "sparkline": [
-              520.9,
-              506.14,
               519.99,
               554.73,
               534.9,
@@ -3036,7 +2995,9 @@
               476.88,
               457.89,
               441.6,
-              439.91
+              439.91,
+              428.19,
+              429.78
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -3044,214 +3005,28 @@
           },
           {
             "rank": 3,
-            "movement": 0,
-            "heldSessions": 19,
-            "ticker": "IDXX",
-            "name": "IDEXX LABORATORIES INC /DE",
-            "market": "US",
-            "sector": "Health Care",
-            "currency": "USD",
-            "price": 710.58,
-            "changePct": 0.42,
-            "score": 69.6,
-            "rawZ": 1.178,
-            "completeness": 0.8,
-            "riskGauge": 3,
-            "entry": {
-              "low": 682.72,
-              "high": 719.87
-            },
-            "stop": null,
-            "targets": {
-              "conservative": 890.98,
-              "base": 1066.5,
-              "bull": 1295.51
-            },
-            "targetBasis": "compounding_scenarios",
-            "thesisInvalidation": [
-              "Return on invested capital declines for three consecutive fiscal years",
-              "Gross margin falls below its 10-year 20th percentile",
-              "Net debt to EBITDA rises above 3.5x",
-              "Share count grows more than 2% per year for three consecutive years"
-            ],
-            "maxHoldSessions": 2520,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "moatStrength": {
-                "raw": 0.869,
-                "z": 1.801
-              },
-              "cashFlowDurability": {
-                "raw": 0.924,
-                "z": 1.084
-              },
-              "reinvestmentRunway": {
-                "raw": 0.06,
-                "z": 1.115
-              },
-              "balanceSheetStrength": {
-                "raw": null,
-                "z": null
-              },
-              "shareholderYield": {
-                "raw": 0.005,
-                "z": 0.012
-              }
-            },
-            "sparkline": [
-              551.21,
-              671.64,
-              672.04,
-              698.55,
-              670.71,
-              676.04,
-              706.65,
-              696.64,
-              702.59,
-              698.02,
-              704.23,
-              700.65,
-              690.24,
-              698.47,
-              689.65,
-              676.21,
-              687.02,
-              712.08,
-              709.46,
-              719.23,
-              709.24,
-              709.84,
-              720.92,
-              712.05,
-              721.02,
-              718.38,
-              722.32,
-              719.47,
-              707.59,
-              710.58
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 4,
             "movement": 2,
-            "heldSessions": 19,
-            "ticker": "XEL",
-            "name": "XCEL ENERGY INC",
-            "market": "US",
-            "sector": "Utilities",
-            "currency": "USD",
-            "price": 75.51,
-            "changePct": -3.07,
-            "score": 68.1,
-            "rawZ": 1.086,
-            "completeness": 0.8,
-            "riskGauge": 1,
-            "entry": {
-              "low": 73.38,
-              "high": 76.22
-            },
-            "stop": null,
-            "targets": null,
-            "targetBasis": "compounding_scenarios",
-            "thesisInvalidation": [
-              "Return on invested capital declines for three consecutive fiscal years",
-              "Gross margin falls below its 10-year 20th percentile",
-              "Net debt to EBITDA rises above 3.5x",
-              "Share count grows more than 2% per year for three consecutive years"
-            ],
-            "maxHoldSessions": 2520,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
-            "catalystCluster": null,
-            "factors": {
-              "moatStrength": {
-                "raw": 0.225,
-                "z": 1.284
-              },
-              "cashFlowDurability": {
-                "raw": 0.73,
-                "z": 3
-              },
-              "reinvestmentRunway": {
-                "raw": null,
-                "z": null
-              },
-              "balanceSheetStrength": {
-                "raw": 2,
-                "z": 0
-              },
-              "shareholderYield": {
-                "raw": -0.772,
-                "z": -1.753
-              }
-            },
-            "sparkline": [
-              79.82,
-              79.33,
-              78.76,
-              80.5,
-              80.37,
-              79.67,
-              80.17,
-              80.12,
-              81.1,
-              81.5,
-              81.61,
-              81.21,
-              80.72,
-              80.65,
-              79.46,
-              79.3,
-              80.51,
-              80.82,
-              81.11,
-              81.47,
-              80.78,
-              81.12,
-              82.02,
-              82.41,
-              81.76,
-              80.91,
-              79.78,
-              79.29,
-              77.9,
-              75.51
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 5,
-            "movement": 0,
-            "heldSessions": 19,
+            "heldSessions": 20,
             "ticker": "EME",
             "name": "EMCOR Group, Inc.",
             "market": "US",
             "sector": "Industrials",
             "currency": "USD",
-            "price": 639.48,
-            "changePct": 1.31,
-            "score": 68.1,
-            "rawZ": 1.083,
+            "price": 640.97,
+            "changePct": 0.4,
+            "score": 67.8,
+            "rawZ": 1.071,
             "completeness": 0.8,
             "riskGauge": 5,
             "entry": {
-              "low": 598.41,
-              "high": 653.17
+              "low": 602.94,
+              "high": 653.65
             },
             "stop": null,
             "targets": {
-              "conservative": 787.65,
-              "base": 929.89,
-              "bull": 1113.23
+              "conservative": 789.49,
+              "base": 932.06,
+              "bull": 1115.82
             },
             "targetBasis": "compounding_scenarios",
             "thesisInvalidation": [
@@ -3266,11 +3041,11 @@
             "factors": {
               "moatStrength": {
                 "raw": 0.717,
-                "z": 1.778
+                "z": 1.733
               },
               "cashFlowDurability": {
                 "raw": 0.875,
-                "z": 0.624
+                "z": 0.632
               },
               "reinvestmentRunway": {
                 "raw": 0.055,
@@ -3282,12 +3057,10 @@
               },
               "shareholderYield": {
                 "raw": 0.317,
-                "z": 0.709
+                "z": 0.713
               }
             },
             "sparkline": [
-              679.55,
-              682.76,
               707.43,
               639.25,
               595.32,
@@ -3315,7 +3088,195 @@
               648.67,
               667.05,
               631.23,
-              639.48
+              639.48,
+              638.39,
+              640.97
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 4,
+            "movement": 0,
+            "heldSessions": 20,
+            "ticker": "XEL",
+            "name": "XCEL ENERGY INC",
+            "market": "US",
+            "sector": "Utilities",
+            "currency": "USD",
+            "price": 77.71,
+            "changePct": 0.95,
+            "score": 67.6,
+            "rawZ": 1.054,
+            "completeness": 0.8,
+            "riskGauge": 1,
+            "entry": {
+              "low": 75.54,
+              "high": 78.43
+            },
+            "stop": null,
+            "targets": null,
+            "targetBasis": "compounding_scenarios",
+            "thesisInvalidation": [
+              "Return on invested capital declines for three consecutive fiscal years",
+              "Gross margin falls below its 10-year 20th percentile",
+              "Net debt to EBITDA rises above 3.5x",
+              "Share count grows more than 2% per year for three consecutive years"
+            ],
+            "maxHoldSessions": 2520,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "moatStrength": {
+                "raw": 0.225,
+                "z": 1.31
+              },
+              "cashFlowDurability": {
+                "raw": 0.73,
+                "z": 2.861
+              },
+              "reinvestmentRunway": {
+                "raw": null,
+                "z": null
+              },
+              "balanceSheetStrength": {
+                "raw": 2,
+                "z": 0
+              },
+              "shareholderYield": {
+                "raw": -0.772,
+                "z": -1.753
+              }
+            },
+            "sparkline": [
+              78.76,
+              80.5,
+              80.37,
+              79.67,
+              80.17,
+              80.12,
+              81.1,
+              81.5,
+              81.61,
+              81.21,
+              80.72,
+              80.65,
+              79.46,
+              79.3,
+              80.51,
+              80.82,
+              81.11,
+              81.47,
+              80.78,
+              81.12,
+              82.02,
+              82.41,
+              81.76,
+              80.91,
+              79.78,
+              79.29,
+              77.9,
+              75.51,
+              76.98,
+              77.71
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 5,
+            "movement": -2,
+            "heldSessions": 20,
+            "ticker": "IDXX",
+            "name": "IDEXX LABORATORIES INC /DE",
+            "market": "US",
+            "sector": "Health Care",
+            "currency": "USD",
+            "price": 691.9,
+            "changePct": -0.09,
+            "score": 67.5,
+            "rawZ": 1.052,
+            "completeness": 0.8,
+            "riskGauge": 3,
+            "entry": {
+              "low": 664.19,
+              "high": 701.14
+            },
+            "stop": null,
+            "targets": {
+              "conservative": 867.56,
+              "base": 1038.46,
+              "bull": 1261.45
+            },
+            "targetBasis": "compounding_scenarios",
+            "thesisInvalidation": [
+              "Return on invested capital declines for three consecutive fiscal years",
+              "Gross margin falls below its 10-year 20th percentile",
+              "Net debt to EBITDA rises above 3.5x",
+              "Share count grows more than 2% per year for three consecutive years"
+            ],
+            "maxHoldSessions": 2520,
+            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalystCluster": null,
+            "factors": {
+              "moatStrength": {
+                "raw": 0.869,
+                "z": 1.666
+              },
+              "cashFlowDurability": {
+                "raw": 0.924,
+                "z": 1.059
+              },
+              "reinvestmentRunway": {
+                "raw": 0.06,
+                "z": 0.808
+              },
+              "balanceSheetStrength": {
+                "raw": null,
+                "z": null
+              },
+              "shareholderYield": {
+                "raw": 0.005,
+                "z": 0.012
+              }
+            },
+            "sparkline": [
+              672.04,
+              698.55,
+              670.71,
+              676.04,
+              706.65,
+              696.64,
+              702.59,
+              698.02,
+              704.23,
+              700.65,
+              690.24,
+              698.47,
+              689.65,
+              676.21,
+              687.02,
+              712.08,
+              709.46,
+              719.23,
+              709.24,
+              709.84,
+              720.92,
+              712.05,
+              721.02,
+              718.38,
+              722.32,
+              719.47,
+              707.59,
+              710.58,
+              692.53,
+              691.9
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -3325,22 +3286,22 @@
           },
           {
             "rank": 6,
-            "movement": 1,
-            "heldSessions": 82,
+            "movement": 0,
+            "heldSessions": 83,
             "ticker": "NEE",
             "name": "NEXTERA ENERGY INC",
             "market": "US",
             "sector": "Utilities",
             "currency": "USD",
-            "price": 80.04,
-            "changePct": -2.9,
+            "price": 79.88,
+            "changePct": -0.5,
             "score": 66.7,
             "rawZ": 1.002,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
-              "low": 77.5,
-              "high": 80.89
+              "low": 77.48,
+              "high": 80.68
             },
             "stop": null,
             "targets": null,
@@ -3377,8 +3338,6 @@
               }
             },
             "sparkline": [
-              83.1,
-              84.41,
               83.71,
               87.8,
               87.61,
@@ -3406,7 +3365,9 @@
               85.39,
               84.91,
               82.43,
-              80.04
+              80.04,
+              80.28,
+              79.88
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -3416,22 +3377,22 @@
           },
           {
             "rank": 7,
-            "movement": 1,
-            "heldSessions": 19,
+            "movement": 0,
+            "heldSessions": 20,
             "ticker": "AEP",
             "name": "AMERICAN ELECTRIC POWER CO INC",
             "market": "US",
             "sector": "Utilities",
             "currency": "USD",
-            "price": 121.17,
-            "changePct": -2.34,
-            "score": 66.5,
-            "rawZ": 0.988,
+            "price": 122.34,
+            "changePct": -0.38,
+            "score": 66.4,
+            "rawZ": 0.986,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
-              "low": 117.26,
-              "high": 122.47
+              "low": 118.59,
+              "high": 123.59
             },
             "stop": null,
             "targets": null,
@@ -3452,7 +3413,7 @@
               },
               "cashFlowDurability": {
                 "raw": 0.755,
-                "z": 3
+                "z": 2.992
               },
               "reinvestmentRunway": {
                 "raw": null,
@@ -3468,8 +3429,6 @@
               }
             },
             "sparkline": [
-              129.23,
-              129.34,
               128.88,
               128.26,
               125.81,
@@ -3497,7 +3456,9 @@
               126.19,
               127.67,
               124.07,
-              121.17
+              121.17,
+              122.81,
+              122.34
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -3507,22 +3468,22 @@
           },
           {
             "rank": 8,
-            "movement": -4,
-            "heldSessions": 18,
+            "movement": 0,
+            "heldSessions": 19,
             "ticker": "NDAQ",
             "name": "NASDAQ, INC.",
             "market": "US",
             "sector": "Financials",
             "currency": "USD",
-            "price": 111.33,
-            "changePct": -0.75,
-            "score": 66.5,
-            "rawZ": 0.988,
+            "price": 109.87,
+            "changePct": 0.46,
+            "score": 65.5,
+            "rawZ": 0.931,
             "completeness": 0.8,
-            "riskGauge": 3,
+            "riskGauge": 2,
             "entry": {
-              "low": 107.31,
-              "high": 112.67
+              "low": 105.97,
+              "high": 111.17
             },
             "stop": null,
             "targets": null,
@@ -3534,16 +3495,16 @@
               "Share count grows more than 2% per year for three consecutive years"
             ],
             "maxHoldSessions": 2520,
-            "catalyst": "NetApp Sees AI Demand Driving Growth Despite Higher Storage Costs Plus 4 related stories.",
+            "catalyst": "Nasdaq 100 Movers: MSTR, HONIV Plus 3 related stories.",
             "catalystCluster": null,
             "factors": {
               "moatStrength": {
                 "raw": 0.556,
-                "z": 2.722
+                "z": 2.582
               },
               "cashFlowDurability": {
                 "raw": 0.973,
-                "z": 1.003
+                "z": 0.978
               },
               "reinvestmentRunway": {
                 "raw": null,
@@ -3559,8 +3520,6 @@
               }
             },
             "sparkline": [
-              106.23,
-              108.62,
               106.97,
               109.7,
               106.53,
@@ -3588,10 +3547,12 @@
               116.02,
               115.96,
               112.17,
-              111.33
+              111.33,
+              109.37,
+              109.87
             ],
-            "newsCount": 2,
-            "sentiment": 0.074,
+            "newsCount": 1,
+            "sentiment": 0,
             "flags": [
               "partial_data"
             ]
@@ -3599,27 +3560,27 @@
           {
             "rank": 9,
             "movement": 0,
-            "heldSessions": 82,
+            "heldSessions": 83,
             "ticker": "ADBE",
             "name": "ADOBE INC.",
             "market": "US",
             "sector": "Information Technology",
             "currency": "USD",
-            "price": 207.89,
-            "changePct": 1.9,
-            "score": 64.3,
-            "rawZ": 0.855,
+            "price": 198.4,
+            "changePct": -3.19,
+            "score": 64,
+            "rawZ": 0.838,
             "completeness": 0.8,
             "riskGauge": 5,
             "entry": {
-              "low": 194.29,
-              "high": 212.42
+              "low": 185.04,
+              "high": 202.85
             },
             "stop": null,
             "targets": {
-              "conservative": 274.97,
-              "base": 342.89,
-              "bull": 434.77
+              "conservative": 262.41,
+              "base": 327.24,
+              "bull": 414.92
             },
             "targetBasis": "compounding_scenarios",
             "thesisInvalidation": [
@@ -3634,15 +3595,15 @@
             "factors": {
               "moatStrength": {
                 "raw": 0.907,
-                "z": 1.604
+                "z": 1.543
               },
               "cashFlowDurability": {
                 "raw": 0.957,
-                "z": 0.669
+                "z": 0.675
               },
               "reinvestmentRunway": {
                 "raw": 0.074,
-                "z": 0.532
+                "z": 0.536
               },
               "balanceSheetStrength": {
                 "raw": null,
@@ -3654,8 +3615,6 @@
               }
             },
             "sparkline": [
-              250.23,
-              251.47,
               246.14,
               248.48,
               246.44,
@@ -3683,7 +3642,9 @@
               220.58,
               208.1,
               204.02,
-              207.89
+              207.89,
+              204.93,
+              198.4
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -3694,27 +3655,27 @@
           {
             "rank": 10,
             "movement": 0,
-            "heldSessions": 82,
+            "heldSessions": 83,
             "ticker": "VZ",
             "name": "VERIZON COMMUNICATIONS INC",
             "market": "US",
             "sector": "Communication Services",
             "currency": "USD",
-            "price": 47.93,
-            "changePct": -0.17,
+            "price": 48.17,
+            "changePct": -0.75,
             "score": 60.3,
             "rawZ": 0.619,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
-              "low": 46.31,
-              "high": 48.47
+              "low": 46.62,
+              "high": 48.69
             },
             "stop": null,
             "targets": {
-              "conservative": 51.74,
-              "base": 55.06,
-              "bull": 58.95
+              "conservative": 52.01,
+              "base": 55.34,
+              "bull": 59.25
             },
             "targetBasis": "compounding_scenarios",
             "thesisInvalidation": [
@@ -3749,8 +3710,6 @@
               }
             },
             "sparkline": [
-              44.73,
-              45.05,
               45.24,
               46.17,
               46.12,
@@ -3778,7 +3737,9 @@
               49.03,
               48.4,
               48.01,
-              47.93
+              47.93,
+              48.54,
+              48.17
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -4548,7 +4509,7 @@
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
-            "catalyst": "최근 48시간 내 매핑된 뉴스 없음. 순위는 가격·거래량·재무 요인만 반영.",
+            "catalyst": "“내 보험 어디가 부족할까”…카카오페이손보, 건강보험 가입자 178% 늘었다",
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
@@ -5544,7 +5505,7 @@
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 45,
-            "catalyst": "최근 48시간 내 매핑된 뉴스 없음. 순위는 가격·거래량·재무 요인만 반영.",
+            "catalyst": "산은 \"KDB생명에 1조 수혈\" 매각 승부수",
             "catalystCluster": null,
             "factors": {
               "trendAlignment": {
