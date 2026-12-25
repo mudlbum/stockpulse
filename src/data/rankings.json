@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:49:37.321Z",
+  "generatedAt": "2026-12-25T04:50:19.692Z",
   "methodologyVersion": "1.0.0",
   "asOf": {
     "US": "2026-12-25",
@@ -134,7 +134,7 @@
             "score": 61.7,
             "rawZ": 0.699,
             "completeness": 0.8,
-            "riskGauge": 1,
+            "riskGauge": 2,
             "entry": {
               "low": 98.24,
               "high": 99.67
@@ -404,7 +404,7 @@
             "score": 57.8,
             "rawZ": 0.466,
             "completeness": 0.8,
-            "riskGauge": 3,
+            "riskGauge": 4,
             "entry": {
               "low": 186.42,
               "high": 191.64
@@ -482,96 +482,6 @@
           },
           {
             "rank": 6,
-            "movement": "NEW",
-            "heldSessions": 1,
-            "ticker": "NDAQ",
-            "name": "NASDAQ, INC.",
-            "market": "US",
-            "sector": "Financials",
-            "currency": "USD",
-            "price": 114.24,
-            "changePct": 0.4,
-            "score": 57.6,
-            "rawZ": 0.457,
-            "completeness": 0.8,
-            "riskGauge": 1,
-            "entry": {
-              "low": 113.65,
-              "high": 115.19
-            },
-            "stop": 110.7,
-            "targets": {
-              "conservative": 116.6,
-              "base": 118.49,
-              "bull": 121.33
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 5,
-            "catalyst": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree Plus 11 related stories.",
-            "catalystCluster": null,
-            "factors": {
-              "relativeVolume": {
-                "raw": null,
-                "z": null
-              },
-              "gapQuality": {
-                "raw": 0.035,
-                "z": -0.185
-              },
-              "newsSentiment": {
-                "raw": 0.794,
-                "z": 1.492
-              },
-              "volatilityExpansion": {
-                "raw": 0,
-                "z": 0
-              },
-              "trendPosition": {
-                "raw": 0.948,
-                "z": 1.303
-              }
-            },
-            "sparkline": [
-              109.38,
-              108.35,
-              108.17,
-              108.22,
-              104.84,
-              105.43,
-              103.66,
-              102.63,
-              105.05,
-              106.12,
-              106.77,
-              108.84,
-              109.08,
-              110.98,
-              112.54,
-              111.27,
-              111.24,
-              112.36,
-              116.02,
-              115.96,
-              112.17,
-              111.33,
-              109.37,
-              108.68,
-              109.27,
-              110.45,
-              112.26,
-              112.27,
-              113.78,
-              114.24
-            ],
-            "newsCount": 5,
-            "sentiment": 0.794,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 7,
             "movement": "NEW",
             "heldSessions": 1,
             "ticker": "PEG",
@@ -661,6 +571,96 @@
             ]
           },
           {
+            "rank": 7,
+            "movement": "NEW",
+            "heldSessions": 1,
+            "ticker": "NDAQ",
+            "name": "NASDAQ, INC.",
+            "market": "US",
+            "sector": "Financials",
+            "currency": "USD",
+            "price": 114.24,
+            "changePct": 0.4,
+            "score": 56.6,
+            "rawZ": 0.397,
+            "completeness": 0.8,
+            "riskGauge": 1,
+            "entry": {
+              "low": 113.65,
+              "high": 115.19
+            },
+            "stop": 110.7,
+            "targets": {
+              "conservative": 116.6,
+              "base": 118.49,
+              "bull": 121.33
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 5,
+            "catalyst": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree Plus 11 related stories.",
+            "catalystCluster": null,
+            "factors": {
+              "relativeVolume": {
+                "raw": null,
+                "z": null
+              },
+              "gapQuality": {
+                "raw": 0.035,
+                "z": -0.185
+              },
+              "newsSentiment": {
+                "raw": 0.765,
+                "z": 1.192
+              },
+              "volatilityExpansion": {
+                "raw": 0,
+                "z": 0
+              },
+              "trendPosition": {
+                "raw": 0.948,
+                "z": 1.303
+              }
+            },
+            "sparkline": [
+              109.38,
+              108.35,
+              108.17,
+              108.22,
+              104.84,
+              105.43,
+              103.66,
+              102.63,
+              105.05,
+              106.12,
+              106.77,
+              108.84,
+              109.08,
+              110.98,
+              112.54,
+              111.27,
+              111.24,
+              112.36,
+              116.02,
+              115.96,
+              112.17,
+              111.33,
+              109.37,
+              108.68,
+              109.27,
+              110.45,
+              112.26,
+              112.27,
+              113.78,
+              114.24
+            ],
+            "newsCount": 5,
+            "sentiment": 0.765,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
             "rank": 8,
             "movement": "NEW",
             "heldSessions": 1,
@@ -671,8 +671,8 @@
             "currency": "USD",
             "price": 643.56,
             "changePct": 0.17,
-            "score": 57.3,
-            "rawZ": 0.436,
+            "score": 56.5,
+            "rawZ": 0.39,
             "completeness": 0.8,
             "riskGauge": 1,
             "entry": {
@@ -700,8 +700,8 @@
                 "z": 0.791
               },
               "newsSentiment": {
-                "raw": 0.559,
-                "z": 0.875
+                "raw": 0.518,
+                "z": 0.646
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -745,7 +745,7 @@
               643.56
             ],
             "newsCount": 1,
-            "sentiment": 0.559,
+            "sentiment": 0.518,
             "flags": [
               "partial_data"
             ]
@@ -1735,7 +1735,7 @@
               26.89
             ],
             "newsCount": 2,
-            "sentiment": 0.309,
+            "sentiment": 0.275,
             "flags": []
           },
           {
@@ -3155,7 +3155,7 @@
               114.24
             ],
             "newsCount": 5,
-            "sentiment": 0.794,
+            "sentiment": 0.765,
             "flags": [
               "partial_data"
             ]
@@ -3375,7 +3375,7 @@
               "Share count grows more than 2% per year for three consecutive years"
             ],
             "maxHoldSessions": 2520,
-            "catalyst": "No mapped news in the last 48 hours. Rank reflects price, volume and fundamental factors only.",
+            "catalyst": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
             "catalystCluster": null,
             "factors": {
               "moatStrength": {
@@ -3431,8 +3431,8 @@
               83.04,
               83.53
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0.568,
             "flags": [
               "partial_data"
             ]
