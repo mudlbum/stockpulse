@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T22:01:23.178Z",
+  "generatedAt": "2026-12-30T02:17:16.044Z",
   "methodologyVersion": "1.0.0",
   "asOf": {
-    "US": "2026-12-29",
+    "US": "2026-12-30",
     "KR": "2026-12-29"
   },
   "regime": {
@@ -24,16 +24,16 @@
       "ultra_short": {
         "market": "US",
         "horizon": "ultra_short",
-        "asOf": "2026-12-29",
-        "turnover30d": 0.7213166144200626,
+        "asOf": "2026-12-30",
+        "turnover30d": 0.7178683385579937,
         "sampleWarning": false,
         "stoppedOut": [],
         "emptyReason": null,
         "rows": [
           {
             "rank": 1,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "movement": 0,
+            "heldSessions": 2,
             "ticker": "MP",
             "name": "MP Materials Corp. / DE",
             "market": "US",
@@ -62,7 +62,7 @@
             "catalystCluster": null,
             "factors": {
               "relativeVolume": {
-                "raw": 4.187,
+                "raw": 4.199,
                 "z": 3
               },
               "gapQuality": {
@@ -122,8 +122,8 @@
           },
           {
             "rank": 2,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "movement": 0,
+            "heldSessions": 2,
             "ticker": "ANF",
             "name": "ABERCROMBIE & FITCH CO /DE/",
             "market": "US",
@@ -212,8 +212,8 @@
           },
           {
             "rank": 3,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "movement": 0,
+            "heldSessions": 2,
             "ticker": "CBOE",
             "name": "Cboe Global Markets, Inc.",
             "market": "US",
@@ -221,8 +221,8 @@
             "currency": "USD",
             "price": 375.5,
             "changePct": 0.57,
-            "score": 68.9,
-            "rawZ": 1.131,
+            "score": 68.5,
+            "rawZ": 1.113,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
@@ -239,7 +239,7 @@
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
             "catalyst": "[美특징주]CME그룹·CBOE, 美 법원 무기한 주식선물 승인 중단에 동반 강세 Plus 1 related story.",
-            "catalystCluster": "c13",
+            "catalystCluster": "c109",
             "factors": {
               "relativeVolume": {
                 "raw": null,
@@ -250,8 +250,8 @@
                 "z": 2.627
               },
               "newsSentiment": {
-                "raw": 0.44,
-                "z": 0.74
+                "raw": 0.414,
+                "z": 0.674
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -295,15 +295,105 @@
               375.5
             ],
             "newsCount": 2,
-            "sentiment": 0.44,
+            "sentiment": 0.414,
             "flags": [
               "partial_data"
             ]
           },
           {
             "rank": 4,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "movement": 2,
+            "heldSessions": 3,
+            "ticker": "LNG",
+            "name": "Cheniere Energy, Inc.",
+            "market": "US",
+            "sector": "Utilities",
+            "currency": "USD",
+            "price": 314.16,
+            "changePct": -0.14,
+            "score": 63.7,
+            "rawZ": 0.825,
+            "completeness": 0.8,
+            "riskGauge": 2,
+            "entry": {
+              "low": 312.21,
+              "high": 317.28
+            },
+            "stop": 302.45,
+            "targets": {
+              "conservative": 321.97,
+              "base": 328.21,
+              "bull": 337.58
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 5,
+            "catalyst": "비에이치아이, LNG·원전 사업 확장에 친환경 기술 확보…성장동력 강화 Plus 6 related stories.",
+            "catalystCluster": null,
+            "factors": {
+              "relativeVolume": {
+                "raw": null,
+                "z": null
+              },
+              "gapQuality": {
+                "raw": 0.043,
+                "z": 1.313
+              },
+              "newsSentiment": {
+                "raw": 0.658,
+                "z": 1.072
+              },
+              "volatilityExpansion": {
+                "raw": 0,
+                "z": 0
+              },
+              "trendPosition": {
+                "raw": 0.613,
+                "z": 0.669
+              }
+            },
+            "sparkline": [
+              308.75,
+              305.2,
+              301.97,
+              296.49,
+              295.37,
+              294.84,
+              295.46,
+              296.01,
+              301.99,
+              305.04,
+              311.16,
+              320.22,
+              326.09,
+              323.51,
+              324.61,
+              320.56,
+              325.79,
+              323.4,
+              320.84,
+              309.21,
+              314,
+              304.16,
+              300.97,
+              305.67,
+              306.63,
+              315.28,
+              311.44,
+              309.48,
+              314.6,
+              314.16
+            ],
+            "newsCount": 2,
+            "sentiment": 0.658,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 5,
+            "movement": -1,
+            "heldSessions": 2,
             "ticker": "AAPL",
             "name": "Apple Inc.",
             "market": "US",
@@ -311,8 +401,8 @@
             "currency": "USD",
             "price": 343.76,
             "changePct": -0.55,
-            "score": 63.7,
-            "rawZ": 0.825,
+            "score": 63.3,
+            "rawZ": 0.8,
             "completeness": 0.8,
             "riskGauge": 1,
             "entry": {
@@ -329,7 +419,7 @@
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
             "catalyst": "[TODAY애플]中 창신메모리 규제 해제에 공급망 다변화 기대…주가 보합권 Plus 4 related stories.",
-            "catalystCluster": "c56",
+            "catalystCluster": "c150",
             "factors": {
               "relativeVolume": {
                 "raw": null,
@@ -340,8 +430,8 @@
                 "z": 1.443
               },
               "newsSentiment": {
-                "raw": 0.6,
-                "z": 1.009
+                "raw": 0.565,
+                "z": 0.921
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -385,15 +475,15 @@
               343.76
             ],
             "newsCount": 3,
-            "sentiment": 0.6,
+            "sentiment": 0.565,
             "flags": [
               "partial_data"
             ]
           },
           {
-            "rank": 5,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "rank": 6,
+            "movement": -1,
+            "heldSessions": 2,
             "ticker": "COP",
             "name": "CONOCOPHILLIPS",
             "market": "US",
@@ -401,8 +491,8 @@
             "currency": "USD",
             "price": 137.63,
             "changePct": 1.02,
-            "score": 62.9,
-            "rawZ": 0.776,
+            "score": 63.3,
+            "rawZ": 0.799,
             "completeness": 0.8,
             "riskGauge": 2,
             "entry": {
@@ -430,8 +520,8 @@
                 "z": 3
               },
               "newsSentiment": {
-                "raw": -0.248,
-                "z": -0.416
+                "raw": -0.206,
+                "z": -0.336
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -475,105 +565,15 @@
               137.63
             ],
             "newsCount": 1,
-            "sentiment": -0.248,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 6,
-            "movement": 2,
-            "heldSessions": 2,
-            "ticker": "LNG",
-            "name": "Cheniere Energy, Inc.",
-            "market": "US",
-            "sector": "Utilities",
-            "currency": "USD",
-            "price": 314.16,
-            "changePct": -0.14,
-            "score": 62.2,
-            "rawZ": 0.734,
-            "completeness": 0.8,
-            "riskGauge": 2,
-            "entry": {
-              "low": 312.21,
-              "high": 317.28
-            },
-            "stop": 302.45,
-            "targets": {
-              "conservative": 321.97,
-              "base": 328.21,
-              "bull": 337.58
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 5,
-            "catalyst": "포스코인터, 인니 가스전 인수로 LNG 밸류체인 강화-하나 Plus 5 related stories.",
-            "catalystCluster": null,
-            "factors": {
-              "relativeVolume": {
-                "raw": null,
-                "z": null
-              },
-              "gapQuality": {
-                "raw": 0.043,
-                "z": 1.313
-              },
-              "newsSentiment": {
-                "raw": 0.448,
-                "z": 0.753
-              },
-              "volatilityExpansion": {
-                "raw": 0,
-                "z": 0
-              },
-              "trendPosition": {
-                "raw": 0.613,
-                "z": 0.669
-              }
-            },
-            "sparkline": [
-              308.75,
-              305.2,
-              301.97,
-              296.49,
-              295.37,
-              294.84,
-              295.46,
-              296.01,
-              301.99,
-              305.04,
-              311.16,
-              320.22,
-              326.09,
-              323.51,
-              324.61,
-              320.56,
-              325.79,
-              323.4,
-              320.84,
-              309.21,
-              314,
-              304.16,
-              300.97,
-              305.67,
-              306.63,
-              315.28,
-              311.44,
-              309.48,
-              314.6,
-              314.16
-            ],
-            "newsCount": 3,
-            "sentiment": 0.448,
+            "sentiment": -0.206,
             "flags": [
               "partial_data"
             ]
           },
           {
             "rank": 7,
-            "movement": -6,
-            "heldSessions": 2,
+            "movement": 0,
+            "heldSessions": 3,
             "ticker": "DIS",
             "name": "Walt Disney Co",
             "market": "US",
@@ -581,8 +581,8 @@
             "currency": "USD",
             "price": 135.3,
             "changePct": -0.71,
-            "score": 60.9,
-            "rawZ": 0.656,
+            "score": 60.4,
+            "rawZ": 0.626,
             "completeness": 0.8,
             "riskGauge": 1,
             "entry": {
@@ -599,7 +599,7 @@
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
             "catalyst": "디즈니·GM, 2027년 대규모 자사주 매입 수혜 기대-울프리서치 Plus 5 related stories.",
-            "catalystCluster": "c131",
+            "catalystCluster": null,
             "factors": {
               "relativeVolume": {
                 "raw": null,
@@ -610,8 +610,8 @@
                 "z": 0
               },
               "newsSentiment": {
-                "raw": 0.823,
-                "z": 1.383
+                "raw": 0.785,
+                "z": 1.28
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -655,15 +655,15 @@
               135.3
             ],
             "newsCount": 6,
-            "sentiment": 0.823,
+            "sentiment": 0.785,
             "flags": [
               "partial_data"
             ]
           },
           {
             "rank": 8,
-            "movement": -6,
-            "heldSessions": 6,
+            "movement": 0,
+            "heldSessions": 7,
             "ticker": "GM",
             "name": "General Motors Co",
             "market": "US",
@@ -671,8 +671,8 @@
             "currency": "USD",
             "price": 90.83,
             "changePct": -0.92,
-            "score": 60.8,
-            "rawZ": 0.65,
+            "score": 60.3,
+            "rawZ": 0.621,
             "completeness": 0.8,
             "riskGauge": 3,
             "entry": {
@@ -689,7 +689,7 @@
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
             "catalyst": "디즈니·GM, 2027년 대규모 자사주 매입 수혜 기대-울프리서치 Plus 5 related stories.",
-            "catalystCluster": "c131",
+            "catalystCluster": null,
             "factors": {
               "relativeVolume": {
                 "raw": null,
@@ -700,8 +700,8 @@
                 "z": 0
               },
               "newsSentiment": {
-                "raw": 0.823,
-                "z": 1.383
+                "raw": 0.785,
+                "z": 1.28
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -745,7 +745,7 @@
               90.83
             ],
             "newsCount": 6,
-            "sentiment": 0.823,
+            "sentiment": 0.785,
             "flags": [
               "partial_data"
             ]
@@ -754,6 +754,96 @@
             "rank": 9,
             "movement": "NEW",
             "heldSessions": 1,
+            "ticker": "XOM",
+            "name": "ExxonMobil Holdings Corp",
+            "market": "US",
+            "sector": "Energy",
+            "currency": "USD",
+            "price": 161.4,
+            "changePct": 0.77,
+            "score": 59.8,
+            "rawZ": 0.587,
+            "completeness": 0.8,
+            "riskGauge": 1,
+            "entry": {
+              "low": 160.6,
+              "high": 162.68
+            },
+            "stop": 156.61,
+            "targets": {
+              "conservative": 164.59,
+              "base": 167.15,
+              "bull": 170.98
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 5,
+            "catalyst": "엑슨모빌, 중동 분쟁 및 정제마진 축소에 목표주가 하향-TD코웬 Plus 1 related story.",
+            "catalystCluster": null,
+            "factors": {
+              "relativeVolume": {
+                "raw": null,
+                "z": null
+              },
+              "gapQuality": {
+                "raw": 0.163,
+                "z": 3
+              },
+              "newsSentiment": {
+                "raw": -0.595,
+                "z": -0.969
+              },
+              "volatilityExpansion": {
+                "raw": 0,
+                "z": 0
+              },
+              "trendPosition": {
+                "raw": 0.167,
+                "z": 0.03
+              }
+            },
+            "sparkline": [
+              169.52,
+              166.87,
+              167.21,
+              160.58,
+              158.93,
+              159.99,
+              156.9,
+              158.23,
+              158.08,
+              160.18,
+              161.5,
+              162.11,
+              163.06,
+              161.37,
+              162.3,
+              162.15,
+              162.74,
+              163.31,
+              161.01,
+              152.54,
+              151.23,
+              146.63,
+              146.9,
+              150.13,
+              154.31,
+              155.9,
+              158.67,
+              159.18,
+              160.16,
+              161.4
+            ],
+            "newsCount": 2,
+            "sentiment": -0.595,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 10,
+            "movement": -1,
+            "heldSessions": 2,
             "ticker": "CME",
             "name": "CME GROUP INC.",
             "market": "US",
@@ -761,8 +851,8 @@
             "currency": "USD",
             "price": 321.86,
             "changePct": -0.03,
-            "score": 60,
-            "rawZ": 0.601,
+            "score": 59.7,
+            "rawZ": 0.582,
             "completeness": 0.8,
             "riskGauge": 1,
             "entry": {
@@ -779,7 +869,7 @@
             "thesisInvalidation": null,
             "maxHoldSessions": 5,
             "catalyst": "[美특징주]CME그룹·CBOE, 美 법원 무기한 주식선물 승인 중단에 동반 강세 Plus 1 related story.",
-            "catalystCluster": "c13",
+            "catalystCluster": "c109",
             "factors": {
               "relativeVolume": {
                 "raw": null,
@@ -790,8 +880,8 @@
                 "z": 0.509
               },
               "newsSentiment": {
-                "raw": 0.44,
-                "z": 0.74
+                "raw": 0.414,
+                "z": 0.674
               },
               "volatilityExpansion": {
                 "raw": 0,
@@ -835,97 +925,7 @@
               321.86
             ],
             "newsCount": 2,
-            "sentiment": 0.44,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 10,
-            "movement": "NEW",
-            "heldSessions": 1,
-            "ticker": "SHOP",
-            "name": "SHOPIFY INC.",
-            "market": "US",
-            "sector": "Information Technology",
-            "currency": "USD",
-            "price": 175.07,
-            "changePct": -2.73,
-            "score": 59.4,
-            "rawZ": 0.564,
-            "completeness": 0.8,
-            "riskGauge": 4,
-            "entry": {
-              "low": 172.96,
-              "high": 178.45
-            },
-            "stop": 162.38,
-            "targets": {
-              "conservative": 183.53,
-              "base": 190.3,
-              "bull": 200.45
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 5,
-            "catalyst": "[개장전특징주]아마존, 엑슨모빌, 스페이스X 外 Plus 6 related stories.",
-            "catalystCluster": "c135",
-            "factors": {
-              "relativeVolume": {
-                "raw": null,
-                "z": null
-              },
-              "gapQuality": {
-                "raw": 0,
-                "z": 0
-              },
-              "newsSentiment": {
-                "raw": 0.66,
-                "z": 1.109
-              },
-              "volatilityExpansion": {
-                "raw": 0,
-                "z": 0
-              },
-              "trendPosition": {
-                "raw": 0.949,
-                "z": 1.152
-              }
-            },
-            "sparkline": [
-              147.09,
-              147.81,
-              141.9,
-              139.42,
-              131.97,
-              123.72,
-              134.3,
-              132.31,
-              133.4,
-              141.78,
-              136.86,
-              140.88,
-              142.56,
-              140.92,
-              141.67,
-              147.02,
-              150.85,
-              154.08,
-              146.2,
-              161.28,
-              164.23,
-              168.52,
-              168.26,
-              166.63,
-              165.71,
-              173.65,
-              176.01,
-              178.48,
-              179.99,
-              175.07
-            ],
-            "newsCount": 2,
-            "sentiment": 0.66,
+            "sentiment": 0.414,
             "flags": [
               "partial_data"
             ]
@@ -941,7 +941,7 @@
           {
             "ticker": "TGT",
             "name": "TARGET CORP",
-            "score": 68.6,
+            "score": 68.1,
             "displacedBy": "sector_cap"
           },
           {
@@ -953,19 +953,19 @@
           {
             "ticker": "ROST",
             "name": "ROSS STORES, INC.",
-            "score": 63.4,
+            "score": 62.8,
             "displacedBy": "sector_cap"
           },
           {
             "ticker": "TJX",
             "name": "TJX COMPANIES INC /DE/",
-            "score": 60.8,
+            "score": 60.2,
             "displacedBy": "sector_cap"
           },
           {
             "ticker": "SBUX",
             "name": "STARBUCKS CORP",
-            "score": 60.5,
+            "score": 59.9,
             "displacedBy": "sector_cap"
           }
         ]
@@ -973,8 +973,8 @@
       "mid_term": {
         "market": "US",
         "horizon": "mid_term",
-        "asOf": "2026-12-29",
-        "turnover30d": 0.08275862068965519,
+        "asOf": "2026-12-30",
+        "turnover30d": 0.0827586206896552,
         "sampleWarning": false,
         "stoppedOut": [],
         "emptyReason": null,
@@ -982,7 +982,7 @@
           {
             "rank": 1,
             "movement": 0,
-            "heldSessions": 33,
+            "heldSessions": 34,
             "ticker": "GKOS",
             "name": "GLAUKOS Corp",
             "market": "US",
@@ -1019,12 +1019,12 @@
                 "z": 2.445
               },
               "earningsDrift": {
-                "raw": 0.071,
+                "raw": 0.069,
                 "z": 3
               },
               "moneyFlow": {
                 "raw": -0.099,
-                "z": -0.116
+                "z": -0.115
               },
               "sectorStrength": {
                 "raw": 0.127,
@@ -1069,8 +1069,8 @@
           },
           {
             "rank": 2,
-            "movement": 2,
-            "heldSessions": 12,
+            "movement": 0,
+            "heldSessions": 13,
             "ticker": "U",
             "name": "Unity Software Inc.",
             "market": "US",
@@ -1078,8 +1078,8 @@
             "currency": "USD",
             "price": 53.79,
             "changePct": 0.56,
-            "score": 79.8,
-            "rawZ": 1.785,
+            "score": 79.7,
+            "rawZ": 1.783,
             "completeness": 1,
             "riskGauge": 5,
             "entry": {
@@ -1107,12 +1107,12 @@
                 "z": 2.349
               },
               "earningsDrift": {
-                "raw": 0.073,
+                "raw": 0.072,
                 "z": 3
               },
               "moneyFlow": {
-                "raw": 0.188,
-                "z": 1.929
+                "raw": 0.189,
+                "z": 1.919
               },
               "sectorStrength": {
                 "raw": -0.068,
@@ -1158,7 +1158,7 @@
           {
             "rank": 3,
             "movement": 0,
-            "heldSessions": 13,
+            "heldSessions": 14,
             "ticker": "APP",
             "name": "AppLovin Corp",
             "market": "US",
@@ -1167,7 +1167,7 @@
             "price": 499.06,
             "changePct": -1.3,
             "score": 78.4,
-            "rawZ": 1.703,
+            "rawZ": 1.701,
             "completeness": 1,
             "riskGauge": 5,
             "entry": {
@@ -1195,12 +1195,12 @@
                 "z": 2.528
               },
               "earningsDrift": {
-                "raw": 0.194,
+                "raw": 0.19,
                 "z": 3
               },
               "moneyFlow": {
                 "raw": 0.103,
-                "z": 1.323
+                "z": 1.315
               },
               "sectorStrength": {
                 "raw": -0.068,
@@ -1245,8 +1245,8 @@
           },
           {
             "rank": 4,
-            "movement": 2,
-            "heldSessions": 2,
+            "movement": 0,
+            "heldSessions": 3,
             "ticker": "VST",
             "name": "Vistra Corp.",
             "market": "US",
@@ -1254,8 +1254,8 @@
             "currency": "USD",
             "price": 147.99,
             "changePct": -0.5,
-            "score": 76.7,
-            "rawZ": 1.6,
+            "score": 76.6,
+            "rawZ": 1.597,
             "completeness": 1,
             "riskGauge": 4,
             "entry": {
@@ -1283,12 +1283,12 @@
                 "z": 3
               },
               "earningsDrift": {
-                "raw": 0.018,
-                "z": 0.915
+                "raw": 0.017,
+                "z": 0.91
               },
               "moneyFlow": {
                 "raw": 0.202,
-                "z": 2.028
+                "z": 2.016
               },
               "sectorStrength": {
                 "raw": -0.029,
@@ -1333,8 +1333,8 @@
           },
           {
             "rank": 5,
-            "movement": -3,
-            "heldSessions": 7,
+            "movement": 0,
+            "heldSessions": 8,
             "ticker": "PRAX",
             "name": "Praxis Precision Medicines, Inc.",
             "market": "US",
@@ -1343,7 +1343,7 @@
             "price": 330.35,
             "changePct": -1.68,
             "score": 76.1,
-            "rawZ": 1.566,
+            "rawZ": 1.565,
             "completeness": 0.8,
             "riskGauge": 5,
             "entry": {
@@ -1371,12 +1371,12 @@
                 "z": null
               },
               "earningsDrift": {
-                "raw": 0.074,
+                "raw": 0.072,
                 "z": 3
               },
               "moneyFlow": {
                 "raw": -0.024,
-                "z": 0.419
+                "z": 0.417
               },
               "sectorStrength": {
                 "raw": 0.127,
@@ -1423,8 +1423,8 @@
           },
           {
             "rank": 6,
-            "movement": 2,
-            "heldSessions": 8,
+            "movement": 0,
+            "heldSessions": 9,
             "ticker": "AVGO",
             "name": "Broadcom Inc.",
             "market": "US",
@@ -1433,7 +1433,7 @@
             "price": 404.12,
             "changePct": 1.44,
             "score": 75.2,
-            "rawZ": 1.514,
+            "rawZ": 1.511,
             "completeness": 1,
             "riskGauge": 4,
             "entry": {
@@ -1462,11 +1462,11 @@
               },
               "earningsDrift": {
                 "raw": 0.008,
-                "z": 0.316
+                "z": 0.315
               },
               "moneyFlow": {
                 "raw": 0.29,
-                "z": 2.56
+                "z": 2.545
               },
               "sectorStrength": {
                 "raw": -0.068,
@@ -1506,13 +1506,13 @@
               404.12
             ],
             "newsCount": 1,
-            "sentiment": 0.194,
+            "sentiment": 0.16,
             "flags": []
           },
           {
             "rank": 7,
-            "movement": -2,
-            "heldSessions": 37,
+            "movement": 0,
+            "heldSessions": 38,
             "ticker": "REGN",
             "name": "REGENERON PHARMACEUTICALS, INC.",
             "market": "US",
@@ -1520,8 +1520,8 @@
             "currency": "USD",
             "price": 1040,
             "changePct": -0.91,
-            "score": 75.2,
-            "rawZ": 1.509,
+            "score": 75.1,
+            "rawZ": 1.505,
             "completeness": 1,
             "riskGauge": 2,
             "entry": {
@@ -1549,8 +1549,8 @@
                 "z": 1.079
               },
               "earningsDrift": {
-                "raw": 0.05,
-                "z": 2.896
+                "raw": 0.049,
+                "z": 2.878
               },
               "moneyFlow": {
                 "raw": -0.08,
@@ -1599,8 +1599,8 @@
           },
           {
             "rank": 8,
-            "movement": -1,
-            "heldSessions": 7,
+            "movement": 0,
+            "heldSessions": 8,
             "ticker": "CPRT",
             "name": "COPART INC",
             "market": "US",
@@ -1637,7 +1637,7 @@
                 "z": null
               },
               "earningsDrift": {
-                "raw": 0.061,
+                "raw": 0.06,
                 "z": 3
               },
               "moneyFlow": {
@@ -1689,8 +1689,8 @@
           },
           {
             "rank": 9,
-            "movement": "NEW",
-            "heldSessions": 1,
+            "movement": 0,
+            "heldSessions": 2,
             "ticker": "NUE",
             "name": "NUCOR CORP",
             "market": "US",
@@ -1699,7 +1699,7 @@
             "price": 278.66,
             "changePct": 1.05,
             "score": 72.2,
-            "rawZ": 1.334,
+            "rawZ": 1.33,
             "completeness": 1,
             "riskGauge": 3,
             "entry": {
@@ -1728,11 +1728,11 @@
               },
               "earningsDrift": {
                 "raw": 0.019,
-                "z": 1.026
+                "z": 1.02
               },
               "moneyFlow": {
                 "raw": 0.26,
-                "z": 2.439
+                "z": 2.424
               },
               "sectorStrength": {
                 "raw": 0.003,
@@ -1777,8 +1777,8 @@
           },
           {
             "rank": 10,
-            "movement": -1,
-            "heldSessions": 2,
+            "movement": 0,
+            "heldSessions": 3,
             "ticker": "CVNA",
             "name": "CARVANA CO.",
             "market": "US",
@@ -1787,7 +1787,7 @@
             "price": 79.92,
             "changePct": -0.91,
             "score": 72.1,
-            "rawZ": 1.326,
+            "rawZ": 1.324,
             "completeness": 1,
             "riskGauge": 4,
             "entry": {
@@ -1815,12 +1815,12 @@
                 "z": 1.728
               },
               "earningsDrift": {
-                "raw": 0.039,
-                "z": 2.215
+                "raw": 0.038,
+                "z": 2.202
               },
               "moneyFlow": {
-                "raw": -0.063,
-                "z": 0.141
+                "raw": -0.062,
+                "z": 0.146
               },
               "sectorStrength": {
                 "raw": 0.037,
@@ -1864,50 +1864,13 @@
             "flags": []
           }
         ],
-        "justMissed": [
-          {
-            "ticker": "ROIV",
-            "name": "Roivant Sciences Ltd.",
-            "score": 82.7,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "MDLN",
-            "name": "Medline Inc.",
-            "score": 77,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "ANET",
-            "name": "Arista Networks, Inc.",
-            "score": 76.3,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "BB",
-            "name": "BLACKBERRY Ltd",
-            "score": 74.8,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "RBRK",
-            "name": "Rubrik, Inc.",
-            "score": 73.7,
-            "displacedBy": "sector_cap"
-          },
-          {
-            "ticker": "NTSK",
-            "name": "Netskope Inc",
-            "score": 73.5,
-            "displacedBy": "sector_cap"
-          }
-        ]
+        "justMissed": []
       },
       "long_term": {
         "market": "US",
         "horizon": "long_term",
-        "asOf": "2026-12-29",
-        "turnover30d": 0.006896551724137932,
+        "asOf": "2026-12-30",
+        "turnover30d": 0.003448275862068966,
         "sampleWarning": false,
         "stoppedOut": [],
         "emptyReason": null,
@@ -1915,7 +1878,7 @@
           {
             "rank": 1,
             "movement": 0,
-            "heldSessions": 72,
+            "heldSessions": 73,
             "ticker": "VST",
             "name": "Vistra Corp.",
             "market": "US",
@@ -2009,7 +1972,7 @@
           {
             "rank": 2,
             "movement": 0,
-            "heldSessions": 72,
+            "heldSessions": 73,
             "ticker": "SO",
             "name": "SOUTHERN CO",
             "market": "US",
@@ -2103,7 +2066,7 @@
           {
             "rank": 3,
             "movement": 0,
-            "heldSessions": 72,
+            "heldSessions": 73,
             "ticker": "CVNA",
             "name": "CARVANA CO.",
             "market": "US",
@@ -2197,7 +2160,7 @@
           {
             "rank": 4,
             "movement": 0,
-            "heldSessions": 70,
+            "heldSessions": 71,
             "ticker": "DXCM",
             "name": "DEXCOM INC",
             "market": "US",
@@ -2291,7 +2254,7 @@
           {
             "rank": 5,
             "movement": 0,
-            "heldSessions": 37,
+            "heldSessions": 38,
             "ticker": "SCCO",
             "name": "SOUTHERN COPPER CORP/",
             "market": "US",
@@ -2385,7 +2348,7 @@
           {
             "rank": 6,
             "movement": 0,
-            "heldSessions": 30,
+            "heldSessions": 31,
             "ticker": "RMD",
             "name": "RESMED INC",
             "market": "US",
@@ -2479,7 +2442,7 @@
           {
             "rank": 7,
             "movement": 0,
-            "heldSessions": 15,
+            "heldSessions": 16,
             "ticker": "SMCI",
             "name": "Super Micro Computer, Inc.",
             "market": "US",
@@ -2565,7 +2528,7 @@
               26.73
             ],
             "newsCount": 2,
-            "sentiment": -0.219,
+            "sentiment": -0.188,
             "flags": [
               "partial_data"
             ]
@@ -2573,7 +2536,7 @@
           {
             "rank": 8,
             "movement": 0,
-            "heldSessions": 33,
+            "heldSessions": 34,
             "ticker": "STRL",
             "name": "STERLING INFRASTRUCTURE, INC.",
             "market": "US",
@@ -2667,7 +2630,7 @@
           {
             "rank": 9,
             "movement": 0,
-            "heldSessions": 72,
+            "heldSessions": 73,
             "ticker": "D",
             "name": "DOMINION ENERGY, INC",
             "market": "US",
@@ -2761,7 +2724,7 @@
           {
             "rank": 10,
             "movement": 0,
-            "heldSessions": 71,
+            "heldSessions": 72,
             "ticker": "CDE",
             "name": "Coeur Mining, Inc.",
             "market": "US",
@@ -2856,8 +2819,8 @@
       "ultra_long": {
         "market": "US",
         "horizon": "ultra_long",
-        "asOf": "2026-12-29",
-        "turnover30d": 0.020689655172413793,
+        "asOf": "2026-12-30",
+        "turnover30d": 0.003448275862068966,
         "sampleWarning": false,
         "stoppedOut": [],
         "emptyReason": null,
@@ -2865,7 +2828,7 @@
           {
             "rank": 1,
             "movement": 0,
-            "heldSessions": 93,
+            "heldSessions": 94,
             "ticker": "MSFT",
             "name": "MICROSOFT CORP",
             "market": "US",
@@ -2958,7 +2921,7 @@
           {
             "rank": 2,
             "movement": 0,
-            "heldSessions": 30,
+            "heldSessions": 31,
             "ticker": "EME",
             "name": "EMCOR Group, Inc.",
             "market": "US",
@@ -3053,7 +3016,7 @@
           {
             "rank": 3,
             "movement": 0,
-            "heldSessions": 30,
+            "heldSessions": 31,
             "ticker": "PSA",
             "name": "Public Storage",
             "market": "US",
@@ -3146,7 +3109,7 @@
           {
             "rank": 4,
             "movement": 0,
-            "heldSessions": 29,
+            "heldSessions": 30,
             "ticker": "NDAQ",
             "name": "NASDAQ, INC.",
             "market": "US",
@@ -3172,7 +3135,7 @@
               "Share count grows more than 2% per year for three consecutive years"
             ],
             "maxHoldSessions": 2520,
-            "catalyst": "2027 Could Bring More Volatility. Here Are 3 Habits That Help Investors Stay Calm. Plus 3 related stories.",
+            "catalyst": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise Plus 4 related stories.",
             "catalystCluster": null,
             "factors": {
               "moatStrength": {
@@ -3228,8 +3191,8 @@
               115.11,
               114.51
             ],
-            "newsCount": 0,
-            "sentiment": null,
+            "newsCount": 1,
+            "sentiment": 0.59,
             "flags": [
               "partial_data"
             ]
@@ -3237,7 +3200,7 @@
           {
             "rank": 5,
             "movement": 0,
-            "heldSessions": 30,
+            "heldSessions": 31,
             "ticker": "IDXX",
             "name": "IDEXX LABORATORIES INC /DE",
             "market": "US",
@@ -3332,7 +3295,7 @@
           {
             "rank": 6,
             "movement": 0,
-            "heldSessions": 30,
+            "heldSessions": 31,
             "ticker": "XEL",
             "name": "XCEL ENERGY INC",
             "market": "US",
@@ -3423,7 +3386,7 @@
           {
             "rank": 7,
             "movement": 0,
-            "heldSessions": 93,
+            "heldSessions": 94,
             "ticker": "NEE",
             "name": "NEXTERA ENERGY INC",
             "market": "US",
@@ -3514,7 +3477,7 @@
           {
             "rank": 8,
             "movement": 0,
-            "heldSessions": 30,
+            "heldSessions": 31,
             "ticker": "AEP",
             "name": "AMERICAN ELECTRIC POWER CO INC",
             "market": "US",
@@ -3605,7 +3568,7 @@
           {
             "rank": 9,
             "movement": 0,
-            "heldSessions": 93,
+            "heldSessions": 94,
             "ticker": "ADBE",
             "name": "ADOBE INC.",
             "market": "US",
@@ -3700,7 +3663,7 @@
           {
             "rank": 10,
             "movement": 0,
-            "heldSessions": 93,
+            "heldSessions": 94,
             "ticker": "VZ",
             "name": "VERIZON COMMUNICATIONS INC",
             "market": "US",
@@ -4350,6 +4313,96 @@
             "rank": 7,
             "movement": "NEW",
             "heldSessions": 1,
+            "ticker": "295310",
+            "name": "에이치브이엠",
+            "market": "KR",
+            "sector": "기술성장기업부",
+            "currency": "KRW",
+            "price": 88400,
+            "changePct": 17.87,
+            "score": 65.6,
+            "rawZ": 0.934,
+            "completeness": 0.8,
+            "riskGauge": 4,
+            "entry": {
+              "low": 86796,
+              "high": 90967
+            },
+            "stop": 74158,
+            "targets": {
+              "conservative": 94817,
+              "base": 99950,
+              "bull": 107650
+            },
+            "targetBasis": "atr",
+            "thesisInvalidation": null,
+            "maxHoldSessions": 5,
+            "catalyst": "에이치브이엠, 올해 매출액 1250억원으로 상향",
+            "catalystCluster": null,
+            "factors": {
+              "relativeVolume": {
+                "raw": 3.226,
+                "z": 1.277
+              },
+              "gapQuality": {
+                "raw": 0.946,
+                "z": 3
+              },
+              "newsSentiment": {
+                "raw": null,
+                "z": null
+              },
+              "volatilityExpansion": {
+                "raw": 0.855,
+                "z": 3
+              },
+              "trendPosition": {
+                "raw": 0.909,
+                "z": 1.137
+              }
+            },
+            "sparkline": [
+              51400,
+              49300,
+              52200,
+              47150,
+              40450,
+              46350,
+              41800,
+              48650,
+              50600,
+              51000,
+              58200,
+              63100,
+              62500,
+              62200,
+              59400,
+              64500,
+              66400,
+              65000,
+              65300,
+              66500,
+              69800,
+              71900,
+              73500,
+              71800,
+              74000,
+              76000,
+              74100,
+              76300,
+              75000,
+              88400
+            ],
+            "newsCount": 0,
+            "sentiment": null,
+            "flags": [
+              "partial_data"
+            ]
+          },
+          {
+            "rank": 8,
+            "movement": "NEW",
+            "heldSessions": 1,
             "ticker": "170920",
             "name": "엘티씨",
             "market": "KR",
@@ -4437,8 +4490,8 @@
             ]
           },
           {
-            "rank": 8,
-            "movement": -5,
+            "rank": 9,
+            "movement": -6,
             "heldSessions": 2,
             "ticker": "060720",
             "name": "KH바텍",
@@ -4527,7 +4580,7 @@
             ]
           },
           {
-            "rank": 9,
+            "rank": 10,
             "movement": "NEW",
             "heldSessions": 1,
             "ticker": "138080",
@@ -4609,96 +4662,6 @@
               28450,
               28500,
               30500
-            ],
-            "newsCount": 0,
-            "sentiment": null,
-            "flags": [
-              "partial_data"
-            ]
-          },
-          {
-            "rank": 10,
-            "movement": "NEW",
-            "heldSessions": 1,
-            "ticker": "475150",
-            "name": "SK이터닉스",
-            "market": "KR",
-            "sector": null,
-            "currency": "KRW",
-            "price": 37300,
-            "changePct": 13.2,
-            "score": 62.8,
-            "rawZ": 0.769,
-            "completeness": 0.8,
-            "riskGauge": 2,
-            "entry": {
-              "low": 36749,
-              "high": 38182
-            },
-            "stop": 32579,
-            "targets": {
-              "conservative": 39506,
-              "base": 41270,
-              "bull": 43917
-            },
-            "targetBasis": "atr",
-            "thesisInvalidation": null,
-            "maxHoldSessions": 5,
-            "catalyst": "최근 48시간 내 매핑된 뉴스 없음. 순위는 가격·거래량·재무 요인만 반영.",
-            "catalystCluster": null,
-            "factors": {
-              "relativeVolume": {
-                "raw": 6.105,
-                "z": 3
-              },
-              "gapQuality": {
-                "raw": 0,
-                "z": -0.674
-              },
-              "newsSentiment": {
-                "raw": null,
-                "z": null
-              },
-              "volatilityExpansion": {
-                "raw": 0.486,
-                "z": 3
-              },
-              "trendPosition": {
-                "raw": 0.254,
-                "z": 0.099
-              }
-            },
-            "sparkline": [
-              38000,
-              39100,
-              36650,
-              35450,
-              33250,
-              30950,
-              30900,
-              28850,
-              27900,
-              28950,
-              27700,
-              27500,
-              30300,
-              31300,
-              32400,
-              32000,
-              31550,
-              32500,
-              31600,
-              31650,
-              32800,
-              32500,
-              32600,
-              32850,
-              33250,
-              32100,
-              32600,
-              32600,
-              32950,
-              37300
             ],
             "newsCount": 0,
             "sentiment": null,
@@ -5282,8 +5245,8 @@
             "targetBasis": "atr",
             "thesisInvalidation": null,
             "maxHoldSessions": 45,
-            "catalyst": "아웅산 수치 아들, 가수 비에 \"미얀마 새해 공연 취소해달라\" 외 7건의 관련 기사.",
-            "catalystCluster": null,
+            "catalyst": "아웅산 수치 아들, 가수 비에 \"미얀마 새해 공연 취소해달라\" 외 11건의 관련 기사.",
+            "catalystCluster": "c28",
             "factors": {
               "trendAlignment": {
                 "raw": 0.519,
@@ -5339,7 +5302,7 @@
               2430
             ],
             "newsCount": 4,
-            "sentiment": 0.65,
+            "sentiment": 0.751,
             "flags": [
               "partial_data"
             ]
@@ -5519,7 +5482,7 @@
               9550
             ],
             "newsCount": 1,
-            "sentiment": 0.443,
+            "sentiment": 0.386,
             "flags": [
               "partial_data"
             ]
@@ -6129,7 +6092,7 @@
             ],
             "maxHoldSessions": 504,
             "catalyst": "\"주가 회복 예상하나…뚜렷한 방향성은 어려울 듯\" 외 10건의 관련 기사.",
-            "catalystCluster": "c24",
+            "catalystCluster": "c118",
             "factors": {
               "growthQuality": {
                 "raw": null,
@@ -6184,8 +6147,8 @@
               178700,
               181100
             ],
-            "newsCount": 3,
-            "sentiment": 0.767,
+            "newsCount": 2,
+            "sentiment": 0.715,
             "flags": [
               "partial_data"
             ]
@@ -6556,8 +6519,8 @@
               35450,
               35850
             ],
-            "newsCount": 2,
-            "sentiment": 0.249,
+            "newsCount": 1,
+            "sentiment": 0.128,
             "flags": [
               "partial_data"
             ]
@@ -7514,8 +7477,8 @@
               1134000,
               1157000
             ],
-            "newsCount": 4,
-            "sentiment": 0.575,
+            "newsCount": 3,
+            "sentiment": 0.587,
             "flags": [
               "partial_data"
             ]
